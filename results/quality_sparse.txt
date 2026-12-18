@@ -1,0 +1,3 @@
+PASS exact deficit, profile optimization and both support endpoints
+PASS direct quality regression at 21 configurations including both endpoints, max abs error 4e-15
+PASS sparse pin basis, Gram determinant and common-projection bound in 48 cases up to 1-1e-13, max abs error 1.91e-11

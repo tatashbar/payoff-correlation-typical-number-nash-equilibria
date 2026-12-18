@@ -1,0 +1,8 @@
+PASS two-threshold slope comparison
+PASS direction derivative
+PASS partial aligned-score derivative
+PASS total aligned-score derivative
+PASS threshold derivative
+PASS support derivative
+PASS positivity identity
+PASS threshold comparison

@@ -1,0 +1,23 @@
+Compiling rs_root.cpp
+Running rs_root
+Compiling scalar.cpp
+Running scalar
+Compiling local.cpp
+Running local
+Compiling verify.cpp
+Running verify
+gauss: same as results/gauss.txt
+exterior: same as results/exterior.txt
+rs_root: same as results/rs_root.txt
+scalar: same as results/scalar.txt
+local: same as results/local.txt
+verify: same as results/verify.txt
+figure: same as results/figure.txt
+curve.tex: same
+gauss_check.py exit=0 seconds=0
+exterior.py exit=0 seconds=0
+rs_root exit=0 seconds=18
+scalar exit=0 seconds=11
+local exit=0 seconds=290
+verify exit=0 seconds=55
+exit=0

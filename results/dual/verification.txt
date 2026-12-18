@@ -1,0 +1,10 @@
+r = -9/20 positive covariance, minimum Schur pivot above 4657 x 10^(-6)
+  sign 1 minimum Schur pivot above 99385 x 10^(-6) for factor 0.93
+  sign -1 minimum Schur pivot above 189817 x 10^(-6) for factor 0.93
+r = -1/4 positive covariance, minimum Schur pivot above 5200 x 10^(-6)
+  sign 1 minimum Schur pivot above 147343 x 10^(-6) for factor 0.93
+  sign -1 minimum Schur pivot above 197735 x 10^(-6) for factor 0.93
+r = 2/5 positive covariance, minimum Schur pivot above 4675 x 10^(-6)
+  sign 1 minimum Schur pivot above 212602 x 10^(-6) for factor 0.93
+  sign -1 minimum Schur pivot above 260489 x 10^(-6) for factor 0.93
+PASS: both constrained Hessians at three isolated scalar solutions

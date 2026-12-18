@@ -1,0 +1,3 @@
+Symbolic mode Hessian and signed determinant cancellation verified.
+Endpoint score comparison, 40 cases, max error 1.9e-15
+Central quadratic comparison, 200 cases, max error 2.5e-10

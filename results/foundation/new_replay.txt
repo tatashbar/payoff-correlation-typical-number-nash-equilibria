@@ -1,0 +1,31 @@
+Fresh results directory replayed.9QCCQsOp
+mean_identities exit=0
+separation exit=0
+transfer_checks exit=0
+pair_check exit=0
+upper_check exit=0
+small_game exit=0
+check_window exit=0
+continuation exit=0
+figure exit=0
+PASS: independently verified GL nodes/weights for orders [8, 12, 16, 20, 24, 32, 40, 48, 64]
+PASS: local scalar root, stability, value
+PASS: derivative signs for scalar branch only
+PASS: independently verified GL nodes/weights for orders [8, 12, 16, 20, 24, 32, 40, 48, 64]
+PASS: isolated root and failure for every b
+PASS: isolated root and failure for every b
+PASS: isolated root and failure for every b
+identical check_window.txt
+identical continuation.txt
+identical figure.txt
+identical mean_identities.txt
+identical obstruction.txt
+identical pair_check.txt
+identical response.txt
+identical separation.txt
+identical small_game.txt
+identical transfer_checks.txt
+identical upper_check.txt
+identical continuation.csv
+identical determinant_tests.pdf
+Replay completed in replayed.9QCCQsOp

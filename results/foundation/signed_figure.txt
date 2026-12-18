@@ -1,0 +1,2 @@
+Three determinant tests on 161 grid values. Table regenerated at nine points.
+Maximum signed value on the scanned grid 0.9068447023717463

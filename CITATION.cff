@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Payoff Correlation and the Typical Number of Nash Equilibria"
+type: article
+authors:
+  - family-names: "Atashbar"
+    given-names: "Tohid"
+    orcid: "https://orcid.org/0009-0006-9907-2777"
+version: "1.0"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+repository-code: "https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria"
+abstract: "For n-action bimatrix games with Gaussian payoffs of within-cell correlation r, the paper proves the exponent of the expected number of Nash equilibria on [-1,1], exponential growth of the count with high probability strictly below that exponent for every r > -1, second-order expansions near zero sum and small-support exponents up to identical payoffs; near r = 0, under computer-assisted results of the Gaussian paper (doi:10.5281/zenodo.25341317) taken as hypothesis (H), the typical rate exists and has slope 0.12867234 at zero (computer-assisted enclosure). Not yet peer reviewed."
+keywords:
+  - random games
+  - Nash equilibria
+  - bimatrix games
+  - correlated payoffs
+  - number of equilibria
+  - zero-sum games
+  - computer-assisted proof

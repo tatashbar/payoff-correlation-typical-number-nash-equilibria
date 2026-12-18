@@ -1,0 +1,71 @@
+{
+  "title": "Payoff Correlation and the Typical Number of Nash Equilibria",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-17",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>Consider an n-action bimatrix game with independent cells and standard Gaussian payoffs of within-cell correlation r. We count all pure and mixed Nash equilibria. We prove the formula for the exponent of the expected count on [-1,1], and we prove that, for each fixed -1 &lt; r &lt;= 1, the count grows exponentially with high probability while its normalized logarithm stays a fixed amount below that exponent. The mean exponent agrees with the annealed calculation of Berg and Weigt, and the replica calculation of Berg predicted the gap. The positive lower bound is uniform on [0,1]. Near zero sum, put eta = 1 + r. For each sufficiently small fixed eta &gt; 0, the log count per action is eta/2 - eta^2/4 + O(eta^3) with high probability, and a uniformly chosen equilibrium in a game drawn first has support share 1/2 - eta/2 + O(eta^2) with high probability; the constants in these O-terms are not computed. A separate shrinking-window analysis gives the critical mean and the localization of all equilibria simultaneously. At nonnegative correlations we determine the small-support exponent through order p as the support fraction p decreases, uniformly up to identical payoffs. At r = 0 the model is the independent Gaussian game, whose typical rate is identified with computer assistance in our paper \"The Typical Number of Nash Equilibria in Gaussian Bimatrix Games\" (version 1.1, doi:10.5281/zenodo.25341317). Taking computer-assisted results of that paper (its Lemma 4, Theorem 5, Lemmas 10-11 and exterior comparisons) as hypothesis (H), we show that the typical rate exists near independence and equals the value of a stationary branch, whose slope at zero is 0.12867234 to eight digits by a computer-assisted enclosure. Interval calculations validate an increasing, strictly concave stationary value and a decreasing candidate support share on [-0.60,1], and a signed determinant estimate shows that the transfer test holds along this branch. Identifying that value with the typical rate on the full interval requires additional global inequalities. In our companion text \"Finite-Variance Universality for the Typical Number of Nash Equilibria\" (version 1.0, doi:10.5281/zenodo.25362771) we compare the count for independent payoffs with a general finite-variance law with a smoothed Gaussian integral. The paper has not yet been peer reviewed.</p><p><strong>Status.</strong> Version 1.0. Not yet peer reviewed. Proved in the text, without computer assistance and without hypothesis (H): the mean exponent (Theorems 4 and 5), exponential growth strictly below it with a uniform lower bound on [0,1] (Theorem 1), the zero-sum window (Theorem 9), the near-zero-sum expansions (Theorem 33, constants not computed), the small-support exponents up to identical payoffs (Theorem 38, Corollary 43, Theorem 39). Proved with computer assistance: the enclosures at r = 0 including the slope of the stationary branch (Theorem 17; response.cpp), the stationary branch on [-0.60,1] (Theorem 46; certify.cpp, path.cpp), and the local tests at r = -9/20, -1/4, 2/5 only (Propositions 45 and 48). Conditional on (H), computer-assisted results proved in the Gaussian paper (its Lemma 4, Theorem 5 and Lemmas 10-11): the local typical rate near r = 0 (Theorems 2 and 26). The programs and their saved outputs are at https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria, in the folders code/ and results/; README.md gives the command and the supported statement of each program.</p><p><strong>Limits.</strong> Gaussian payoffs with one correlation within each cell. The typical rate is identified only near r = 0, on a neighborhood whose radius is not computed, and only under (H); away from zero it is open. The interval proofs on [-0.60,1] concern the stationary equations, not the count. The computer-assisted steps are not formal proofs and do not check the probabilistic arguments. The proof is not machine-checked in full.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.3 (OpenAI) and Claude Fable 5.2 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper, saved outputs and text CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "random games",
+    "Nash equilibria",
+    "bimatrix games",
+    "correlated payoffs",
+    "number of equilibria",
+    "zero-sum games",
+    "identical-interest games",
+    "quenched complexity",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25341317",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25362771",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25112191",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25253442",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.geb.2004.10.008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevE.61.2327",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1209/epl/i1999-00456-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.geb.2024.03.011",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "v1.0"
+}

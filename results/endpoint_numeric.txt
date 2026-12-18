@@ -1,0 +1,2 @@
+PASS full vs projected log contrast, 80 tests, maximum error 4.04e-09
+PASS exactly two pinned null modes and at most eight changed modes, 96 tests, smallest third eigenvalue 0.0412

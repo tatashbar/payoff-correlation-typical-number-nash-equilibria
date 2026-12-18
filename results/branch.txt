@@ -1,0 +1,251 @@
+PASS: independently verified GL nodes/weights for orders [8, 12, 16, 20, 24, 32, 40, 48, 64]
+nodes -600 -595
+nodes -595 -590
+nodes -590 -585
+nodes -585 -580
+nodes -580 -575
+nodes -575 -570
+nodes -570 -565
+nodes -565 -560
+nodes -560 -555
+nodes -555 -550
+nodes -550 -545
+nodes -545 -540
+nodes -540 -535
+nodes -535 -530
+nodes -530 -525
+nodes -525 -520
+nodes -520 -515
+nodes -515 -510
+nodes -510 -505
+nodes -505 -500
+nodes -500 -495
+nodes -495 -490
+nodes -490 -485
+nodes -485 -480
+nodes -480 -475
+nodes -475 -470
+nodes -470 -465
+nodes -465 -460
+nodes -460 -455
+nodes -455 -450
+nodes -450 -440
+nodes -440 -430
+nodes -430 -420
+nodes -420 -410
+nodes -410 -400
+nodes -400 -390
+nodes -390 -380
+nodes -380 -370
+nodes -370 -360
+nodes -360 -350
+nodes -350 -335
+nodes -335 -320
+nodes -320 -305
+nodes -305 -290
+nodes -290 -275
+nodes -275 -260
+nodes -260 -245
+nodes -245 -230
+nodes -230 -215
+nodes -215 -200
+nodes -200 -175
+nodes -175 -150
+nodes -150 -125
+nodes -125 -100
+nodes -100 -75
+nodes -75 -50
+nodes -50 -25
+nodes -25 0
+nodes 0 40
+nodes 40 80
+nodes 80 120
+nodes 120 160
+nodes 160 200
+nodes 200 240
+nodes 240 280
+nodes 280 320
+nodes 320 360
+nodes 360 400
+nodes 400 440
+nodes 440 480
+nodes 480 520
+nodes 520 560
+nodes 560 600
+nodes 600 640
+nodes 640 680
+nodes 680 720
+nodes 720 760
+nodes 760 800
+nodes 800 840
+nodes 840 880
+nodes 880 920
+nodes 920 960
+nodes 960 1000
+P -600 C100 H1.55e+07 diff=2.24e-15 resid=3.51e-11 defect=0.406 q=0.531 outcome=7.76e-11
+D -600 Sp=0.295938:0.298966 Spp=-0.434014 pp=-0.169722 err=0.000163 sigma=0.83904 stab=0.83904
+P -595 C96.7 H1.5e+07 diff=3.21e-15 resid=3.25e-11 defect=0.381 q=0.497 outcome=7.23e-11
+D -595 Sp=0.29377:0.296784 Spp=-0.43198 pp=-0.16728 err=0.000163 sigma=0.835959 stab=0.835959
+P -590 C93.5 H1.45e+07 diff=4.42e-15 resid=2.9e-11 defect=0.358 q=0.467 outcome=6.64e-11
+D -590 Sp=0.291611:0.294611 Spp=-0.429876 pp=-0.164864 err=0.000163 sigma=0.832898 stab=0.832898
+P -585 C90.5 H1.4e+07 diff=2.01e-15 resid=2.85e-11 defect=0.337 q=0.438 outcome=6.35e-11
+D -585 Sp=0.289464:0.292448 Spp=-0.427719 pp=-0.162482 err=0.000163 sigma=0.829846 stab=0.829846
+P -580 C87.6 H1.36e+07 diff=1.88e-15 resid=2.53e-11 defect=0.317 q=0.412 outcome=5.82e-11
+D -580 Sp=0.287327:0.290295 Spp=-0.425509 pp=-0.160133 err=0.000163 sigma=0.826822 stab=0.826822
+P -575 C84.8 H1.32e+07 diff=1.78e-15 resid=2.34e-11 defect=0.298 q=0.388 outcome=5.44e-11
+D -575 Sp=0.285201:0.288153 Spp=-0.423248 pp=-0.157818 err=0.000163 sigma=0.823819 stab=0.823819
+P -570 C82.2 H1.28e+07 diff=2.49e-15 resid=2.23e-11 defect=0.281 q=0.365 outcome=5.15e-11
+D -570 Sp=0.283087:0.286021 Spp=-0.420936 pp=-0.155536 err=0.000163 sigma=0.820839 stab=0.820839
+P -565 C79.8 H1.25e+07 diff=3.01e-15 resid=2.04e-11 defect=0.265 q=0.344 outcome=4.79e-11
+D -565 Sp=0.280985:0.2839 Spp=-0.418574 pp=-0.153286 err=0.000163 sigma=0.817881 stab=0.817881
+P -560 C77.4 H1.21e+07 diff=2.03e-15 resid=1.89e-11 defect=0.25 q=0.325 outcome=4.49e-11
+D -560 Sp=0.278894:0.28179 Spp=-0.416165 pp=-0.151068 err=0.000163 sigma=0.814939 stab=0.814939
+P -555 C75.2 H1.18e+07 diff=2.35e-15 resid=1.75e-11 defect=0.235 q=0.307 outcome=4.2e-11
+D -555 Sp=0.276816:0.279692 Spp=-0.41371 pp=-0.148881 err=0.000163 sigma=0.812024 stab=0.812024
+P -550 C73 H1.16e+07 diff=1.28e-15 resid=1.64e-11 defect=0.222 q=0.29 outcome=3.96e-11
+D -550 Sp=0.27475:0.277606 Spp=-0.41121 pp=-0.146726 err=0.000163 sigma=0.809126 stab=0.809126
+P -545 C71 H1.13e+07 diff=1.64e-15 resid=1.53e-11 defect=0.21 q=0.274 outcome=3.72e-11
+D -545 Sp=0.272697:0.275532 Spp=-0.408668 pp=-0.144601 err=0.000163 sigma=0.806255 stab=0.806255
+P -540 C69.1 H1.1e+07 diff=2.4e-15 resid=1.46e-11 defect=0.198 q=0.259 outcome=3.53e-11
+D -540 Sp=0.270657:0.27347 Spp=-0.406085 pp=-0.142508 err=0.000163 sigma=0.803408 stab=0.803408
+P -535 C67.2 H1.08e+07 diff=1.26e-15 resid=1.36e-11 defect=0.187 q=0.245 outcome=3.32e-11
+D -535 Sp=0.268629:0.271421 Spp=-0.403464 pp=-0.140444 err=0.000163 sigma=0.800578 stab=0.800578
+P -530 C65.4 H1.06e+07 diff=1.64e-15 resid=1.23e-11 defect=0.177 q=0.233 outcome=3.09e-11
+D -530 Sp=0.266615:0.269385 Spp=-0.400806 pp=-0.13841 err=0.000163 sigma=0.797775 stab=0.797775
+P -525 C63.8 H1.04e+07 diff=1.12e-15 resid=1.2e-11 defect=0.168 q=0.221 outcome=2.97e-11
+D -525 Sp=0.264615:0.267362 Spp=-0.398113 pp=-0.136406 err=0.000163 sigma=0.794993 stab=0.794993
+P -520 C62.2 H1.02e+07 diff=1.91e-15 resid=1.13e-11 defect=0.159 q=0.209 outcome=2.81e-11
+D -520 Sp=0.262628:0.265352 Spp=-0.395388 pp=-0.13443 err=0.000163 sigma=0.792238 stab=0.792238
+P -515 C60.6 H9.98e+06 diff=1.29e-15 resid=1.09e-11 defect=0.15 q=0.199 outcome=2.68e-11
+D -515 Sp=0.260654:0.263356 Spp=-0.392633 pp=-0.132484 err=0.000163 sigma=0.789501 stab=0.789501
+P -510 C59.1 H9.81e+06 diff=1.29e-15 resid=9.99e-12 defect=0.142 q=0.189 outcome=2.51e-11
+D -510 Sp=0.258695:0.261373 Spp=-0.38985 pp=-0.130567 err=0.000163 sigma=0.786789 stab=0.786789
+P -505 C57.7 H9.64e+06 diff=1.22e-15 resid=9.6e-12 defect=0.135 q=0.179 outcome=2.39e-11
+D -505 Sp=0.256749:0.259404 Spp=-0.38704 pp=-0.128677 err=0.000163 sigma=0.7841 stab=0.7841
+P -500 C56.4 H9.47e+06 diff=1.59e-15 resid=8.32e-12 defect=0.128 q=0.171 outcome=2.2e-11
+D -500 Sp=0.254818:0.257449 Spp=-0.384207 pp=-0.126816 err=0.000163 sigma=0.781436 stab=0.781436
+P -495 C55.1 H9.32e+06 diff=1.08e-15 resid=7.87e-12 defect=0.121 q=0.162 outcome=2.09e-11
+D -495 Sp=0.252901:0.255508 Spp=-0.381351 pp=-0.124981 err=0.000163 sigma=0.778793 stab=0.778793
+P -490 C53.8 H9.18e+06 diff=1.2e-15 resid=7.45e-12 defect=0.115 q=0.155 outcome=1.98e-11
+D -490 Sp=0.250998:0.253582 Spp=-0.378476 pp=-0.123175 err=0.000163 sigma=0.776174 stab=0.776174
+P -485 C52.6 H9.04e+06 diff=1.37e-15 resid=6.9e-12 defect=0.109 q=0.147 outcome=1.87e-11
+D -485 Sp=0.24911:0.251669 Spp=-0.375583 pp=-0.121395 err=0.000163 sigma=0.773579 stab=0.773579
+P -480 C51.5 H8.9e+06 diff=1.28e-15 resid=6.75e-12 defect=0.104 q=0.14 outcome=1.8e-11
+D -480 Sp=0.247236:0.249772 Spp=-0.372675 pp=-0.119643 err=0.000163 sigma=0.771006 stab=0.771006
+P -475 C50.4 H8.78e+06 diff=7.7e-16 resid=6.35e-12 defect=0.0984 q=0.134 outcome=1.71e-11
+D -475 Sp=0.245377:0.247888 Spp=-0.369752 pp=-0.117917 err=0.000163 sigma=0.768455 stab=0.768455
+P -470 C49.3 H8.66e+06 diff=1.22e-15 resid=5.97e-12 defect=0.0935 q=0.128 outcome=1.62e-11
+D -470 Sp=0.243533:0.24602 Spp=-0.366817 pp=-0.116217 err=0.000163 sigma=0.76593 stab=0.76593
+P -465 C48.3 H8.54e+06 diff=1.52e-15 resid=5.59e-12 defect=0.0889 q=0.122 outcome=1.53e-11
+D -465 Sp=0.241703:0.244166 Spp=-0.363873 pp=-0.114544 err=0.000163 sigma=0.763427 stab=0.763427
+P -460 C47.3 H8.43e+06 diff=1.07e-15 resid=5.39e-12 defect=0.0851 q=0.117 outcome=1.47e-11
+D -460 Sp=0.239888:0.242327 Spp=-0.360919 pp=-0.112896 err=0.000163 sigma=0.760945 stab=0.760945
+P -455 C46.4 H8.32e+06 diff=1.13e-15 resid=5.23e-12 defect=0.0829 q=0.114 outcome=1.43e-11
+D -455 Sp=0.238088:0.240503 Spp=-0.35796 pp=-0.111274 err=0.000163 sigma=0.758487 stab=0.758487
+P -450 C45 H9.57e+06 diff=1.14e-15 resid=5e-12 defect=0.16 q=0.169 outcome=8.38e-12
+D -450 Sp=0.23423:0.238992 Spp=-0.35116 pp=-0.0986641 err=2.04e-05 sigma=0.736594 stab=0.736594
+P -440 C43.3 H9.27e+06 diff=9.65e-16 resid=4.47e-12 defect=0.152 q=0.16 outcome=7.68e-12
+D -440 Sp=0.230742:0.235409 Spp=-0.345245 pp=-0.0959791 err=2.04e-05 sigma=0.731403 stab=0.731403
+P -430 C41.7 H8.99e+06 diff=1.26e-15 resid=4.17e-12 defect=0.145 q=0.152 outcome=7.22e-12
+D -430 Sp=0.227314:0.231886 Spp=-0.339336 pp=-0.0933735 err=2.04e-05 sigma=0.726321 stab=0.726321
+P -420 C40.2 H8.74e+06 diff=8.33e-16 resid=3.83e-12 defect=0.138 q=0.145 outcome=6.73e-12
+D -420 Sp=0.223946:0.228424 Spp=-0.333444 pp=-0.0908458 err=2.04e-05 sigma=0.721345 stab=0.721345
+P -410 C38.9 H8.51e+06 diff=6.78e-16 resid=3.54e-12 defect=0.131 q=0.138 outcome=6.3e-12
+D -410 Sp=0.220636:0.225021 Spp=-0.327579 pp=-0.088394 err=2.04e-05 sigma=0.716476 stab=0.716476
+P -400 C37.6 H8.3e+06 diff=5.43e-16 resid=3.34e-12 defect=0.125 q=0.132 outcome=5.97e-12
+D -400 Sp=0.217384:0.221679 Spp=-0.32175 pp=-0.0860163 err=2.04e-05 sigma=0.711712 stab=0.711712
+P -390 C36.4 H8.1e+06 diff=8.22e-16 resid=3.09e-12 defect=0.12 q=0.125 outcome=5.6e-12
+D -390 Sp=0.214191:0.218395 Spp=-0.315964 pp=-0.083711 err=2.04e-05 sigma=0.707051 stab=0.707051
+P -380 C35.2 H7.92e+06 diff=5.96e-16 resid=2.91e-12 defect=0.114 q=0.12 outcome=5.31e-12
+D -380 Sp=0.211056:0.215171 Spp=-0.310228 pp=-0.0814761 err=2.04e-05 sigma=0.702491 stab=0.702491
+P -370 C34.2 H7.76e+06 diff=5.94e-16 resid=2.7e-12 defect=0.109 q=0.114 outcome=4.99e-12
+D -370 Sp=0.207978:0.212006 Spp=-0.304548 pp=-0.0793096 err=2.04e-05 sigma=0.698029 stab=0.698029
+P -360 C33.2 H7.6e+06 diff=7.7e-16 resid=2.57e-12 defect=0.104 q=0.109 outcome=4.75e-12
+D -360 Sp=0.204957:0.208899 Spp=-0.298931 pp=-0.07721 err=2.04e-05 sigma=0.693666 stab=0.693666
+P -350 C32 H8.18e+06 diff=6.87e-16 resid=2.4e-12 defect=0.148 q=0.154 outcome=5.47e-12
+D -350 Sp=0.200305:0.206066 Spp=-0.289781 pp=-0.067594 err=1.36e-05 sigma=0.69392 stab=0.69392
+P -335 C30.7 H7.91e+06 diff=6.61e-16 resid=2.19e-12 defect=0.139 q=0.144 outcome=5.07e-12
+D -335 Sp=0.196011:0.201588 Spp=-0.281693 pp=-0.0650791 err=1.36e-05 sigma=0.687329 stab=0.687329
+P -320 C29.5 H7.67e+06 diff=6.65e-16 resid=2.03e-12 defect=0.13 q=0.135 outcome=4.73e-12
+D -320 Sp=0.191838:0.197236 Spp=-0.273782 pp=-0.0626748 err=1.36e-05 sigma=0.680965 stab=0.680965
+P -305 C28.4 H7.46e+06 diff=6.92e-16 resid=1.93e-12 defect=0.122 q=0.127 outcome=4.46e-12
+D -305 Sp=0.187782:0.193008 Spp=-0.266056 pp=-0.0603765 err=1.36e-05 sigma=0.674818 stab=0.674818
+P -290 C27.4 H7.26e+06 diff=7.79e-16 resid=1.78e-12 defect=0.115 q=0.119 outcome=4.16e-12
+D -290 Sp=0.183841:0.1889 Spp=-0.258523 pp=-0.0581799 err=1.36e-05 sigma=0.668956 stab=0.668956
+P -275 C26.5 H7.09e+06 diff=4.75e-16 resid=1.66e-12 defect=0.108 q=0.112 outcome=3.9e-12
+D -275 Sp=0.180012:0.184909 Spp=-0.251186 pp=-0.0560805 err=1.36e-05 sigma=0.663376 stab=0.663376
+P -260 C25.6 H6.93e+06 diff=4.6e-16 resid=1.56e-12 defect=0.103 q=0.106 outcome=3.69e-12
+D -260 Sp=0.176292:0.181033 Spp=-0.244048 pp=-0.054074 err=1.36e-05 sigma=0.657977 stab=0.657977
+P -245 C24.8 H6.79e+06 diff=6.71e-16 resid=1.47e-12 defect=0.0979 q=0.101 outcome=3.5e-12
+D -245 Sp=0.172677:0.177268 Spp=-0.23711 pp=-0.0521564 err=1.36e-05 sigma=0.652751 stab=0.652751
+P -230 C24.1 H6.66e+06 diff=7.08e-16 resid=1.41e-12 defect=0.0933 q=0.0965 outcome=3.34e-12
+D -230 Sp=0.169166:0.173611 Spp=-0.230374 pp=-0.0503234 err=1.36e-05 sigma=0.64769 stab=0.64769
+P -215 C23.4 H6.55e+06 diff=4.83e-16 resid=1.34e-12 defect=0.0889 q=0.092 outcome=3.18e-12
+D -215 Sp=0.165754:0.17006 Spp=-0.223837 pp=-0.0485713 err=1.36e-05 sigma=0.642787 stab=0.642787
+P -200 C22.5 H7.07e+06 diff=8.51e-16 resid=1.28e-12 defect=0.14 q=0.143 outcome=4.13e-12
+D -200 Sp=0.159992:0.166883 Spp=-0.212345 pp=-0.0383377 err=8.16e-06 sigma=0.64231 stab=0.64231
+P -175 C21.5 H6.83e+06 diff=5.24e-16 resid=1.18e-12 defect=0.13 q=0.132 outcome=3.83e-12
+D -175 Sp=0.154794:0.161332 Spp=-0.20251 pp=-0.0364206 err=8.16e-06 sigma=0.63424 stab=0.63424
+P -150 C20.7 H6.63e+06 diff=5.02e-16 resid=1.11e-12 defect=0.12 q=0.123 outcome=3.57e-12
+D -150 Sp=0.149837:0.156044 Spp=-0.193187 pp=-0.0346229 err=8.16e-06 sigma=0.626599 stab=0.626599
+P -125 C19.9 H6.45e+06 diff=5.73e-16 resid=1.06e-12 defect=0.112 q=0.115 outcome=3.35e-12
+D -125 Sp=0.145108:0.151004 Spp=-0.184356 pp=-0.0329369 err=8.16e-06 sigma=0.619354 stab=0.619354
+P -100 C19.1 H6.3e+06 diff=5.42e-16 resid=1.01e-12 defect=0.105 q=0.107 outcome=3.15e-12
+D -100 Sp=0.140595:0.146198 Spp=-0.175997 pp=-0.0313552 err=8.16e-06 sigma=0.612474 stab=0.612474
+P -75 C18.5 H6.18e+06 diff=5.44e-16 resid=9.63e-13 defect=0.098 q=0.1 outcome=2.97e-12
+D -75 Sp=0.136285:0.141614 Spp=-0.168089 pp=-0.0298708 err=8.16e-06 sigma=0.605934 stab=0.605934
+P -50 C17.9 H6.07e+06 diff=4.76e-16 resid=9.26e-13 defect=0.0919 q=0.0941 outcome=2.81e-12
+D -50 Sp=0.132169:0.13724 Spp=-0.160607 pp=-0.0284771 err=8.16e-06 sigma=0.599708 stab=0.599708
+P -25 C17.3 H5.98e+06 diff=6.81e-16 resid=8.99e-13 defect=0.0863 q=0.0884 outcome=2.67e-12
+D -25 Sp=0.128235:0.133064 Spp=-0.153531 pp=-0.0271678 err=8.16e-06 sigma=0.593775 stab=0.593775
+P 0 C17 H6.42e+06 diff=7.59e-16 resid=8.93e-13 defect=0.128 q=0.13 outcome=3.49e-12
+D 0 Sp=0.122034:0.12931 Spp=-0.142172 pp=-0.0189453 err=5.1e-06 sigma=0.591076 stab=0.614719
+P 40 C16.8 H6.51e+06 diff=4.2e-16 resid=8.95e-13 defect=0.116 q=0.119 outcome=3.27e-12
+D 40 Sp=0.116524:0.12327 Spp=-0.132629 pp=-0.0173859 err=5.1e-06 sigma=0.583042 stab=0.629685
+P 80 C16.6 H6.62e+06 diff=7.13e-16 resid=9.21e-13 defect=0.106 q=0.109 outcome=3.09e-12
+D 80 Sp=0.111381:0.117647 Spp=-0.123887 pp=-0.0159881 err=5.1e-06 sigma=0.575515 stab=0.644577
+P 120 C16.4 H6.75e+06 diff=6.37e-16 resid=9.39e-13 defect=0.0975 q=0.0997 outcome=2.93e-12
+D 120 Sp=0.106575:0.112403 Spp=-0.115871 pp=-0.0147336 err=5.1e-06 sigma=0.568443 stab=0.659394
+P 160 C16.2 H6.9e+06 diff=8.37e-16 resid=9.47e-13 defect=0.0897 q=0.0919 outcome=2.79e-12
+D 160 Sp=0.102078:0.107508 Spp=-0.108514 pp=-0.0136058 err=5.1e-06 sigma=0.561784 stab=0.674141
+P 200 C16.1 H7.05e+06 diff=6.37e-16 resid=9.66e-13 defect=0.0828 q=0.085 outcome=2.67e-12
+D 200 Sp=0.0978634:0.102931 Spp=-0.101754 pp=-0.0125903 err=5.1e-06 sigma=0.555499 stab=0.688818
+P 240 C15.9 H7.22e+06 diff=4.99e-16 resid=9.8e-13 defect=0.0766 q=0.0789 outcome=2.56e-12
+D 240 Sp=0.0939097:0.0986458 Spp=-0.0955364 pp=-0.0116743 err=5.1e-06 sigma=0.549555 stab=0.703431
+P 280 C15.8 H7.4e+06 diff=6.96e-16 resid=9.95e-13 defect=0.0711 q=0.0734 outcome=2.46e-12
+D 280 Sp=0.0901957:0.0946286 Spp=-0.0898096 pp=-0.0108463 err=5.1e-06 sigma=0.543925 stab=0.717981
+P 320 C15.7 H7.59e+06 diff=5.66e-16 resid=1.04e-12 defect=0.0661 q=0.0685 outcome=2.41e-12
+D 320 Sp=0.0867025:0.0908576 Spp=-0.0845283 pp=-0.0100965 err=5.1e-06 sigma=0.538581 stab=0.73247
+P 360 C15.6 H7.8e+06 diff=7.46e-16 resid=1.08e-12 defect=0.0616 q=0.0641 outcome=2.36e-12
+D 360 Sp=0.0834131:0.0873131 Spp=-0.0796515 pp=-0.00941612 err=5.1e-06 sigma=0.5335 stab=0.746901
+P 400 C15.5 H8.01e+06 diff=6.7e-16 resid=1.11e-12 defect=0.0576 q=0.0601 outcome=2.31e-12
+D 400 Sp=0.080312:0.0839775 Spp=-0.0751424 pp=-0.00879748 err=5.1e-06 sigma=0.528663 stab=0.761274
+P 440 C15.4 H8.24e+06 diff=4.88e-16 resid=1.14e-12 defect=0.054 q=0.0565 outcome=2.27e-12
+D 440 Sp=0.0773851:0.0808345 Spp=-0.0709677 pp=-0.00823389 err=5.1e-06 sigma=0.524049 stab=0.775593
+P 480 C15.3 H8.47e+06 diff=5.02e-16 resid=1.19e-12 defect=0.0506 q=0.0532 outcome=2.25e-12
+D 480 Sp=0.0746194:0.0778696 Spp=-0.0670977 pp=-0.00771944 err=5.1e-06 sigma=0.519644 stab=0.789859
+P 520 C15.2 H8.72e+06 diff=6.98e-16 resid=1.22e-12 defect=0.0477 q=0.0503 outcome=2.23e-12
+D 520 Sp=0.0720034:0.0750695 Spp=-0.0635055 pp=-0.00724894 err=5.1e-06 sigma=0.515448 stab=0.804099
+P 560 C15.1 H8.99e+06 diff=4.14e-16 resid=1.27e-12 defect=0.0453 q=0.0481 outcome=2.23e-12
+D 560 Sp=0.0695263:0.0724221 Spp=-0.060167 pp=-0.00681783 err=5.1e-06 sigma=0.511484 stab=0.818375
+P 600 C15.1 H9.26e+06 diff=6.15e-16 resid=1.3e-12 defect=0.0432 q=0.046 outcome=2.22e-12
+D 600 Sp=0.0671784:0.0699165 Spp=-0.0570603 pp=-0.00642209 err=5.1e-06 sigma=0.507681 stab=0.832598
+P 640 C15 H9.55e+06 diff=5.38e-16 resid=1.32e-12 defect=0.0412 q=0.0441 outcome=2.2e-12
+D 640 Sp=0.0649509:0.0675425 Spp=-0.0541659 pp=-0.00605816 err=5.1e-06 sigma=0.504027 stab=0.846766
+P 680 C14.9 H9.86e+06 diff=5.37e-16 resid=1.39e-12 defect=0.0394 q=0.0423 outcome=2.23e-12
+D 680 Sp=0.0628354:0.065291 Spp=-0.051466 pp=-0.0057229 err=5.1e-06 sigma=0.500514 stab=0.860884
+P 720 C14.9 H1.02e+07 diff=4.9e-16 resid=1.41e-12 defect=0.0377 q=0.0407 outcome=2.23e-12
+D 720 Sp=0.0608246:0.0631536 Spp=-0.0489446 pp=-0.00541353 err=5.1e-06 sigma=0.497133 stab=0.874953
+P 760 C14.8 H1.05e+07 diff=8.3e-16 resid=1.44e-12 defect=0.0361 q=0.0392 outcome=2.23e-12
+D 760 Sp=0.0589116:0.0611227 Spp=-0.0465873 pp=-0.00512757 err=5.1e-06 sigma=0.493876 stab=0.888977
+P 800 C14.7 H1.09e+07 diff=6.32e-16 resid=1.47e-12 defect=0.0346 q=0.0379 outcome=2.23e-12
+D 800 Sp=0.05709:0.0591911 Spp=-0.0443809 pp=-0.00486283 err=5.1e-06 sigma=0.490736 stab=0.902954
+P 840 C14.7 H1.12e+07 diff=7.34e-16 resid=1.52e-12 defect=0.0333 q=0.0366 outcome=2.25e-12
+D 840 Sp=0.055354:0.0573525 Spp=-0.0423135 pp=-0.00461735 err=5.1e-06 sigma=0.487706 stab=0.916888
+P 880 C14.6 H1.16e+07 diff=6.53e-16 resid=1.59e-12 defect=0.032 q=0.0354 outcome=2.3e-12
+D 880 Sp=0.0536984:0.0556008 Spp=-0.0403744 pp=-0.00438939 err=5.1e-06 sigma=0.484781 stab=0.93078
+P 920 C14.6 H1.2e+07 diff=6.81e-16 resid=1.58e-12 defect=0.0308 q=0.0343 outcome=2.27e-12
+D 920 Sp=0.052118:0.0539305 Spp=-0.0385537 pp=-0.00417739 err=5.1e-06 sigma=0.481955 stab=0.944632
+P 960 C14.6 H1.25e+07 diff=7.98e-16 resid=1.66e-12 defect=0.0297 q=0.0333 outcome=2.32e-12
+D 960 Sp=0.0506084:0.0523367 Spp=-0.0368425 pp=-0.00397995 err=5.1e-06 sigma=0.479223 stab=0.958445
+PASS 83 patches, 1992 nodes, 82 joins, 4 anchors.

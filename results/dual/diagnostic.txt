@@ -1,0 +1,8 @@
+r=+0.00 mode=+1  max analytic vs numerical curvature error 3e-08  top factor 0.853490
+r=+0.00 mode=-1  max analytic vs numerical curvature error 3.2e-08  top factor 0.761795
+r=-0.25 mode=+1  max analytic vs numerical curvature error 3.9e-08  top factor 0.874202
+r=-0.25 mode=-1  max analytic vs numerical curvature error 3.8e-08  top factor 0.799215
+r=-0.45 mode=+1  max analytic vs numerical curvature error 3.6e-08  top factor 0.896481
+r=-0.45 mode=-1  max analytic vs numerical curvature error 4.2e-08  top factor 0.837825
+r=+0.40 mode=+1  max analytic vs numerical curvature error 2.7e-08  top factor 0.835823
+r=+0.40 mode=-1  max analytic vs numerical curvature error 2.3e-08  top factor 0.707581

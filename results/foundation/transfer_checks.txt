@@ -1,0 +1,4 @@
+PASS: 27 exact rational cases, n=4, output overlap=3/5
+Wick monomial slots 28; same-copy forward-reverse signs 8; distinct mixed channel pairs 16
+Joint covariance, Onsager shift, scalar tilt and density exponent agree
+Tests include kappa=t=1 with axial jitter; no uniform bound tested

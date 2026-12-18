@@ -1,0 +1,4 @@
+PASS: 120 direct covariance and likelihood checks including t = +/-1.
+Max absolute errors: covariance < 1e-11, likelihood terms < 1e-8, central log factor < 1e-10.
+PASS: axis error at zero cross-products decayed by a factor between 14 and 18 on three successive halvings.
+Numerical diagnostics only.

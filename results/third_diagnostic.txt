@@ -1,0 +1,7 @@
+eta=0.05    scale/eta=3.2036859    variance/eta=0.7120086   cubic=-0.1951330
+eta=0.02    scale/eta=3.2720912    variance/eta=0.7349322   cubic=-0.1867197
+eta=0.01    scale/eta=3.3005286    variance/eta=0.7424840   cubic=-0.1839634
+eta=0.005    scale/eta=3.3159293    variance/eta=0.7462461   cubic=-0.1825944
+eta=0.001    scale/eta=3.3288474    variance/eta=0.7492498   cubic=-0.1815036
+eta=0.0005    scale/eta=3.3305005    variance/eta=0.7496250   cubic=-0.1813675
+PASS 18 direct-vs-heat comparisons and limiting coefficient diagnostics

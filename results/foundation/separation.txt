@@ -1,0 +1,5 @@
+r = -7/200 cells = 200 target = 693/2500 minimum rational slack (rounded below) = 18701368 * 10^(-12)
+r = -1/25 cells = 200 target = 277/1000 minimum rational slack (rounded below) = 276142273 * 10^(-12)
+r = 0 cells = 1 target = 141/500 minimum rational slack (rounded below) = 204715178 * 10^(-12)
+PASS: mean bounds and obstruction, using exact rational arithmetic
+PASS: tangent upper bounds at -0.03434 and -0.035, gap curvature at zero

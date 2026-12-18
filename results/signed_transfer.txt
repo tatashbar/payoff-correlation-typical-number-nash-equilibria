@@ -1,0 +1,6 @@
+PASS symbolic signed skew entries: 784
+PASS symbolic one-axis skew columns: 6
+PASS symbolic sector reductions, arbitrary derivative and density
+PASS congruence, singular complex factors and cyclic Gram identity
+PASS diagonal characteristic polynomial
+PASS one-axis completed-square identity
