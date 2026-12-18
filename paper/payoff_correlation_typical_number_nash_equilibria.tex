@@ -8,8 +8,8 @@
 \DeclareTextCommandDefault{\textasteriskcentered}{\ensuremath{*}}
 \DeclareTextCommandDefault{\textbullet}{\ensuremath{\bullet}}
 \hyphenation{payoffs}
-\newcommand{\paperversion}{1.2}
-\newcommand{\paperdate}{17 December 2026}
+\newcommand{\paperversion}{1.3}
+\newcommand{\paperdate}{18 December 2026}
 \newcommand{\repourl}{https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria}
 \newcommand{\univurl}{https://github.com/tatashbar/finite-variance-universality-nash-equilibria}
 \makeatletter
@@ -37,7 +37,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Consider an $n$-action bimatrix game with independent cells and standard Gaussian payoffs of within-cell correlation $r$. We count all pure and mixed Nash equilibria. We prove the formula for the exponent of the expected count on $[-1,1]$, and we prove that, for each fixed $-1<r\le1$, the count grows exponentially with high probability while its normalized logarithm stays a fixed amount below that exponent. The mean exponent agrees with the annealed calculation of Berg and Weigt, and the replica calculation of Berg predicted the gap. The positive lower bound is uniform on $[0,1]$. For $|r|<1$ the normalized log count concentrates around its expectation; our text ``Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range'' (version 1.0, doi:10.5281/zenodo.25365353) extends this to the closed interval $[-1,1]$. If each game is weighted in proportion to its number of equilibria, then for $|r|<1$ the normalized log count concentrates exponentially about a continuous rate $c_\star(r)>\beta(r)$, where $\beta(r)$ is the exponent of the mean; under the original law such games are exponentially rare. For $|r|<1$ a signed block comparison bounds the oscillation of the mean log count per action across dimensions, and we prove convergence of a smoothed pressure, the expected logarithm of the conditional mean count after independent Gaussian noise is added to the payoffs, when that noise is sufficiently strong; whether the mean log count itself converges at general fixed correlations remains open. Near zero sum, put $\epsilon=1+r$. There is an $\epsilon_0>0$, whose value the proof does not give, such that for each fixed $0<\epsilon<\epsilon_0$ the log count per action converges in probability and almost surely to a limit $s$, with $s=\epsilon/2-\epsilon^2/4+(29/48-\pi/4)\epsilon^3+O(\epsilon^4)$, and, with high probability, a uniformly chosen equilibrium in a game drawn first has support share within any fixed tolerance of $p_s=1/2-\epsilon/2+(7/8-\pi/4)\epsilon^2+O(\epsilon^3)$; the constants in these $O$-terms are not computed. An entropy inequality for two copies gives the lower bound, and conditioning successively on Gaussian matrix images gives the matching upper bound, the count on a window of support sizes and the limiting empirical law of strategies and scores. A separate shrinking-window analysis gives the critical mean and the localization of all equilibria simultaneously. At nonnegative correlations we determine the small-support exponent through order $p$ as the support fraction $p$ decreases, uniformly up to identical payoffs. At identical payoffs, computer-assisted rational certificates show that the log count per action is at most $.3608$ with exponentially high probability, while the exponent of the mean exceeds $.3615$, and a rotation argument bounds the average variance of the log count per action over dimensions $N$ to $2N$ by $O(1/\log N)$. At $r=0$ the model is the independent Gaussian game, whose typical rate is identified with computer assistance in our paper ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.2, doi:10.5281/zenodo.25341317). Taking computer-assisted results of that paper (its Lemma~4, Theorem~5, Lemmas~10--11 and exterior comparisons) as hypothesis (H), we show that the typical rate exists near independence and equals the value of a stationary branch, whose slope at zero is $0.12867234$ to eight digits by a computer-assisted enclosure. Interval calculations validate an increasing, strictly concave stationary value and a decreasing candidate support share on $[-0.60,1]$, and a signed determinant estimate shows that the transfer test holds along this branch. Identifying that value with the typical rate at general fixed correlations requires additional global inequalities; at $r=-9/20$ partial computer-assisted results settle parts of the lower and the upper comparison, including the upper bound $.202618$ for the limit superior of the mean log count per action, against a stationary value above $.19785$. In our companion text ``Finite-Variance Universality for the Typical Number of Nash Equilibria'' (version 1.0, doi:10.5281/zenodo.25362771) we compare the count for independent payoffs with a general finite-variance law with a smoothed Gaussian integral. The paper has not yet been peer reviewed.
+Consider an $n$-action bimatrix game with independent cells and standard Gaussian payoffs of within-cell correlation $r$. We count all pure and mixed Nash equilibria. We prove the formula for the exponent of the expected count on $[-1,1]$, and we prove that, for each fixed $-1<r\le1$, the count grows exponentially with high probability while its normalized logarithm stays a fixed amount below that exponent. The mean exponent agrees with the annealed calculation of Berg and Weigt, and the replica calculation of Berg predicted the gap. The positive lower bound is uniform on $[0,1]$. For $|r|<1$ the normalized log count concentrates around its expectation; our text ``Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range'' (version 1.0, doi:10.5281/zenodo.25365353) extends this to the closed interval $[-1,1]$. If each game is weighted in proportion to its number of equilibria, then for $|r|<1$ the normalized log count concentrates exponentially about a continuous rate $c_\star(r)>\beta(r)$, where $\beta(r)$ is the exponent of the mean; under the original law such games are exponentially rare. For $|r|<1$ a signed block comparison bounds the oscillation of the mean log count per action across dimensions, and we prove convergence of a smoothed pressure, the expected logarithm of the conditional mean count after independent Gaussian noise is added to the payoffs, when that noise is sufficiently strong; whether the mean log count itself converges at general fixed correlations remains open. Near zero sum, put $\epsilon=1+r$. There is an $\epsilon_0>0$, whose value the proof does not give, such that for each fixed $0<\epsilon<\epsilon_0$ the log count per action converges in probability and almost surely to a limit $s$, with $s=\epsilon/2-\epsilon^2/4+(29/48-\pi/4)\epsilon^3+O(\epsilon^4)$, and, with high probability, a uniformly chosen equilibrium in a game drawn first has support share within any fixed tolerance of $p_s=1/2-\epsilon/2+(7/8-\pi/4)\epsilon^2+O(\epsilon^3)$; the constants in these $O$-terms are not computed. An entropy inequality for two copies gives the lower bound, and conditioning successively on Gaussian matrix images gives the matching upper bound, the count on a window of support sizes and the limiting empirical law of strategies and scores. A separate shrinking-window analysis gives the critical mean and the localization of all equilibria simultaneously. At nonnegative correlations we determine the small-support exponent through order $p$ as the support fraction $p$ decreases, uniformly up to identical payoffs. At identical payoffs, computer-assisted rational certificates show that the log count per action is at most $.3608$ with exponentially high probability, while the exponent of the mean exceeds $.3615$, and a rotation argument bounds the average variance of the log count per action over dimensions $N$ to $2N$ by $O(1/\log N)$. At $r=0$ the model is the independent Gaussian game, whose typical rate is identified with computer assistance in our paper ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.3, doi:10.5281/zenodo.25341317). Taking computer-assisted results of that paper (its Lemma~4, Theorem~5, Lemmas~10--11 and exterior comparisons) as hypothesis (H), we show that the typical rate exists near independence and equals the value of a stationary branch, whose slope at zero is $0.12867234$ to eight digits by a computer-assisted enclosure. Interval calculations validate an increasing, strictly concave stationary value and a decreasing candidate support share on $[-0.60,1]$, and a signed determinant estimate shows that the transfer test holds along this branch. Two additional global comparisons suffice to identify that value with the typical rate at a fixed correlation. At $r=-9/20$ both are proved with computer assistance in our text ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation $-9/20$'' (version 1.0, doi:10.5281/zenodo.25370097). Using them we show that, along every deterministic sequence of correlations tending to $-9/20$, the log count per action converges almost surely to the stationary value, which lies in $(.1981269210,.1981269238)$, and that at $-9/20$ a uniformly chosen equilibrium in a game drawn first has support share converging in probability to a limit in $(.33469910,.33469922)$. By a further result of that text the identification extends to an open interval about $-9/20$, on which the typical rate is increasing and strictly concave; the proof does not give the length of this interval. At the other correlations of the branch, apart from the neighborhood of independence under (H), the identification remains open. In our companion text ``Finite-Variance Universality for the Typical Number of Nash Equilibria'' (version 1.1, doi:10.5281/zenodo.25362771) we compare the count for independent payoffs with a general finite-variance law with a smoothed Gaussian integral. The paper has not yet been peer reviewed.
 \end{abstract}
 
 \noindent\textit{Keywords.} Random games, bimatrix games, correlated payoffs, mixed strategies, Nash equilibria, zero-sum games, identical-interest games. \par\smallskip\noindent\textit{JEL classification.} C72.
@@ -81,7 +81,7 @@ Continuity extends this deterministic bound to $r=1$. Fix $p$ still smaller so $
 \end{proof}
 
 \smallskip
-{\small\textit{Status.} Version \paperversion, \paperdate. Not yet peer reviewed. Theorems~\ref{th:growth} and~\ref{th:zero-law}, the concentration results of Part~II and the boundary results are proved analytically, without computer assistance and without hypothesis (H) below; so are the count-weighted law (Theorem~\ref{intro:weighted}), the dimension comparisons of Part~III and the concentration results at identical payoffs in Part~VII; the proof of Theorem~\ref{th:zero-law} gives no numerical value of its interval. At identical payoffs Proposition~\ref{prop:cap} and Theorem~\ref{th:totalcap} are computer assisted: they rest on rational certificates. The bounds at $r=-9/20$ in Part~XI are computer assisted and partial. The local typical rate near independence (Theorems~\ref{th:main} and~\ref{th:strength}) is conditional on (H), which consists of computer-assisted results of \cite{gaussian}, and uses a computer-assisted enclosure (Theorem~\ref{thm:scalarresponse}). Section~\ref{sec:howdone} states the status of each claim.}
+{\small\textit{Status.} Version \paperversion, \paperdate. Not yet peer reviewed. Theorems~\ref{th:growth} and~\ref{th:zero-law}, the concentration results of Part~II and the boundary results are proved analytically, without computer assistance and without hypothesis (H) below; so are the count-weighted law (Theorem~\ref{intro:weighted}), the dimension comparisons of Part~III and the concentration results at identical payoffs in Part~VII; the proof of Theorem~\ref{th:zero-law} gives no numerical value of its interval. At identical payoffs Proposition~\ref{prop:cap} and Theorem~\ref{th:totalcap} are computer assisted: they rest on rational certificates. The results at $r=-9/20$ in Part~XI are computer assisted. Theorem~\ref{fixed:rate} identifies the typical rate at $-9/20$, and Corollary~\ref{fixed:interval} on an open interval about $-9/20$ whose length the proof does not give; both rest on the computer-assisted global comparisons of \cite{exact}. The local typical rate near independence (Theorems~\ref{th:main} and~\ref{th:strength}) is conditional on (H), which consists of computer-assisted results of \cite{gaussian}, and uses a computer-assisted enclosure (Theorem~\ref{thm:scalarresponse}). Section~\ref{sec:howdone} states the status of each claim.}
 
 \subsection{Concentration and the role of the mean logarithm}
 For every $r_*<1$ and every deterministic sequence $|r_n|\le r_*$ we prove
@@ -92,7 +92,7 @@ almost surely under any coupling across dimensions and in every finite $L^a$.
 Theorems~\ref{th:vcon} and~\ref{th:vexp} give inverse-power bounds of every order on the two tails and an exponential bound on the upper tail. A row of $A$, given the other payoff matrix, has a mean chosen from the very matrix that determines the column player's best replies. The proof compares two nearby versions of this row and bounds the sum of the resulting costs in the observed game. In particular a scalar formula for the limit is unnecessary for this step.
 Our text \cite{concentration} proves, by replacing one random projection, that concentration holds on the closed interval: for every $h>0$ the probabilities $\Pr\{L_n(r)-\mathbb E L_n(r)>h\}$ and $\Pr\{\mathbb E L_n(r)-L_n(r)>h\}$ are at most $Ce^{-cn}$ and $Ce^{-cn^\nu}$, uniformly in $-1\le r\le1$, and $L_n(r_n)-\mathbb E L_n(r_n)\to0$ almost surely and in every finite $L^p$ for every deterministic sequence $r_n\in[-1,1]$, including zero sum and identical payoffs \cite[Theorem~1.1]{concentration}. It also proves that the functions $\mathbb E L_n$ are equicontinuous on $[-1,1]$ \cite[Theorem~1.2]{concentration}.
 
-The functions $g_n(r)=\mathbb E L_n(r)$ are locally equicontinuous in the interior. Thus the growth bounds of Theorem~\ref{th:growth} hold uniformly on compact interior sets with inverse-power error of every order, by Corollary~\ref{cor:interior}. To prove a typical rate there it remains to prove convergence of $g_n$. We do so in the following region without imposing the independent comparisons used later.
+The functions $g_n(r)=\mathbb E L_n(r)$ are locally equicontinuous in the interior. Thus the growth bounds of Theorem~\ref{th:growth} hold uniformly on compact interior sets with inverse-power error of every order, by Corollary~\ref{cor:interior}. To prove a typical rate there it remains to prove convergence of $g_n$. We do so in the following region without imposing the independent comparisons used later. Part~XI gives a separate identification at $r=-9/20$ and on an open interval about it (Section~\ref{fixed:sec}), using the computer-assisted comparisons of \cite{exact}.
 
 \subsection{The exact rate and support law near zero sum}
 \begin{theorem}[An interval of exact identification]\label{th:zero-law}
@@ -151,7 +151,7 @@ At $r=-\rho$ choose $p=\Pr(G>a_*)$ so the mean squared excess given $G>a_*$ is $
 The preceding bounds apply to the actual count without assuming a scalar solution. A stronger question asks when $L_n$ itself converges in probability and which supports then dominate. Write $\mathcal S$ and $p_{\rm stat}$ for the value and activity of the stationary system of Section~\ref{sec:scalarbranch}. Close to independence the following comparison hypotheses suffice to identify them with $s$ and the game-first limit $p$.
 
 \paragraph{Hypothesis (H).}
-Use the independent solution and strict comparisons proved in \cite{gaussian}, version 1.2 of 17 December 2026 (its statement and equation numbers are those of version 1.1). To specify exactly which parts enter, we list the inputs in the variables used below.
+Use the independent solution and strict comparisons proved in \cite{gaussian}, version 1.3 of 17 December 2026 (its statement and equation numbers are those of version 1.1). To specify exactly which parts enter, we list the inputs in the variables used below.
 \begin{enumerate}
 \item At $r=0$ the selected root with $D=1$ satisfies the normalization and stability bounds of Section~\ref{sec:scalarbranch}, in particular $\sqrt{A_0D_0}+B_0<.576$ (identified with the contraction factor (11) of \cite{gaussian} in Section~\ref{sec:synthesis}). This is Lemma 4 and equations (6), (10) and (11) of \cite{gaussian}. We repeat the root and stability check.
 \item At this root the untruncated site law with $\alpha=1$ has $\mathbb E\log Q(u,v)\le-.00245(u^2+v^2)$ for $|u|,|v|<1$, with $Q$ defined just above \eqref{eq:Quniform}. This is the strict two-coordinate inequality of \cite[Theorem 5]{gaussian}. Lemma~\ref{lem:rotation} proves the analytic rotation implication used with it.
@@ -195,7 +195,15 @@ Pooled support $p_{\rm pool}$ & $0.31591589$ & $-0.04348714$\\
 Thus both gaps are strictly positive and decrease locally with $r$. The pooled entries follow from Theorem~\ref{thm:anneal-symmetric}. For the strict comparisons it suffices to bound $\sqrt{2/\pi}$ between $.79788$ and $.79789$ and $p_{\rm pool}(0)$ between $.3159$ and $.3160$, by integrating the alternating Taylor bounds for $e^{-x^2/2}$ on $[0,.798]$.
 
 
-Under (H), Corollary~\ref{cor:interior} gives almost sure convergence of the total throughout the interval of Theorem~\ref{th:main}. The separate rotation estimate in Theorem~\ref{th:strength} also gives summable error bounds for empirical selection on a possibly smaller interval. Theorem~\ref{thm:certpath} validates the stationary solution on $[-0.60,1]$, where $\mathcal S$ increases strictly and is strictly concave and $p_{\rm stat}$ decreases strictly. These are properties of the equations. The remaining comparisons for identification on that segment appear in Sections~\ref{sec:fixed} and~\ref{sec:outlook}.
+Under (H), Corollary~\ref{cor:interior} gives almost sure convergence of the total throughout the interval of Theorem~\ref{th:main}. The separate rotation estimate in Theorem~\ref{th:strength} also gives summable error bounds for empirical selection on a possibly smaller interval. Theorem~\ref{thm:certpath} validates the stationary solution on $[-0.60,1]$, where $\mathcal S$ increases strictly and is strictly concave and $p_{\rm stat}$ decreases strictly. These are properties of the equations. They supply a candidate at each correlation of the segment; the two global comparisons that suffice to identify the count with it are separate from the continuation argument (Sections~\ref{sec:fixed} and~\ref{sec:outlook}).
+
+\paragraph{An interval around a fixed interior correlation.}
+At $r_0=-9/20$ the two comparisons are completed with computer assistance in \cite{exact}. Theorem~\ref{fixed:rate} gives, for each prescribed deterministic $r_n\to r_0$,
+\[
+ L_n(r_n)\longrightarrow S=\mathcal S(r_0)\quad\text{almost surely},
+ \qquad .1981269210<S<.1981269238 .
+\]
+At $r_0$, a uniformly selected equilibrium in a game drawn first uses a fraction of actions converging in probability to $p\in(.33469910,.33469922)$ on each side. These results use the stationary branch, the transfer arguments in this paper and the global certificates in \cite{exact}. Corollary~\ref{fixed:interval} identifies the same branch on an open interval containing $r_0$. The proof does not determine its length or whether it meets the interval of Theorem~\ref{th:zero-law}.
 
 \subsection{Changing the sampling law and the dimension}
 
@@ -283,7 +291,7 @@ Symbol & Meaning in Parts III, VII and XI\\
 $a_n$, $b_n$, $c_\star$ & $a_n(r)=g_n(r)=\mathbb E L_n(r)$; $b_n(\theta,r)=(n\theta)^{-1}\log\mathbb E N_n(r)^\theta$ (written $b_n(t,r)$ in Section~\ref{sc:moment}) and $f_n=\theta b_n$; $B_n(\theta,s,r)$ its smoothed version; $\mathfrak b_n$ the pressure at a deterministic support of Section~\ref{gl:section}; $c_\star(r)$ the rate under the count-weighted law $P_n^\star$; $b(r)$ the lower bound of Theorem~\ref{th:growth}.\\[3pt]
 $s$, $h$, $\alpha$ & In Sections~\ref{sec:det}--\ref{f5:sec}, $s\in(0,1)$ is a smoothing noise level, $s_n=n^{-1/10}$, $t=\sqrt{1-s^2}$, $h_n(s)$ the smoothed pressure, $h(p)$ the binary entropy, $d$ and $T$ the support and tie cutoffs, $J_{n,m}$ the signed block integral and $\alpha=t^2(1+|r|)/s^2$; elsewhere $s(r)$ is the probability limit.\\[3pt]
 Part~VII & At identical payoffs, $\eta$ and $\eta_0$ are small fixed exponents, $D=n^{1-\eta}$, and $Q=e^{\gamma n}+N_n(1)$ with a floor exponent $\gamma$.\\[3pt]
-Part~XI & At $r=-9/20$: $S=\mathcal S(-9/20)$, $F=\mathcal F_r$ the tower functional, $P$ the activity probability; in Sections~\ref{sec:entropy4}--\ref{sec:low5}, $u_i,t_i,z_i,w_i$ are overlaps of two copies and $\rho=9/20$; in Sections~\ref{up:section}--\ref{r5:upper}, $t_i$ are raw ties, $u,w$ their half sum and half difference, $D_i^\pm$ divergences, $\rho$ a projected radius and $\zeta=S-F$ a gap.\\
+Part~XI & At $r=-9/20$: $S=\mathcal S(-9/20)$, $F=\mathcal F_r$ the tower functional, $P$ the activity probability; in Sections~\ref{sec:entropy4}--\ref{sec:low5}, $u_i,t_i,z_i,w_i$ are overlaps of two copies and $\rho=9/20$; in Sections~\ref{up:section}--\ref{r5:upper}, $t_i$ are raw ties, $u,w$ their half sum and half difference, $D_i^\pm$ divergences, $\rho$ a projected radius and $\zeta=S-F$ a gap; in Section~\ref{fixed:sec}, $r_0=-9/20$, $p$ the stationary activity and $v_*$ the stationary triple of support fraction and ties.\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -297,7 +305,7 @@ In the scalar system with mean conditional variance $D=1$, dividing both coordin
 \paragraph{How the proofs fit together.}
 Parts I and II compare the mean with a typical game and establish interior concentration. Part III studies the effect of changing the dimension or the sampling law. Part IV constructs two Gaussian observations and proves the conditional law near independence. Its transfer and rotation arguments have separate analytic statements. Parts V and VI use the comparison methods to obtain lower bounds without (H). Part VII treats the loss of independent payoff noise at the common-payoff endpoint.
 
-Part VIII isolates two comparisons sufficient to turn a stationary solution into a typical rate. The estimates on a single axis in Part V restrict the upper problem in Part X. Part IX proves the lower bound near zero sum, including the contribution from unequal overlaps. The cubic expansion follows at Theorem~\ref{th:window}. Part X proves the matching upper bound and the empirical law. Part XI tests the same two comparisons farther from zero sum, where a strict global bound is still missing.
+Part VIII isolates two comparisons sufficient to turn a stationary solution into a typical rate. The estimates on a single axis in Part V restrict the upper problem in Part X. Part IX proves the lower bound near zero sum, including the contribution from unequal overlaps. The cubic expansion follows at Theorem~\ref{th:window}. Part X proves the matching upper bound and the empirical law. Part XI develops both comparisons at $-9/20$, and Section~\ref{fixed:sec} shows how their completion in \cite{exact} identifies there the total count, the count at prescribed support sizes and the typical support fraction and ties.
 
 \paragraph{Guide to the results.}
 \begin{center}
@@ -307,7 +315,7 @@ Analytic bounds & Theorems~\ref{th:growth}, \ref{thm:minus} and~\ref{thm:sharpmi
 Exact law near zero sum & Theorem~\ref{th:zero-law}, with Theorems~\ref{th:window} and~\ref{th:exactprofile}, is proved analytically on an interval whose size the proof does not give.\\[3pt]
 Count-weighted law and dimensions & Theorems~\ref{intro:weighted}, \ref{f5:weighted}, \ref{sc:fracthm}, \ref{gl:quant}, \ref{g5:th} and~\ref{f5:main} and Proposition~\ref{g5:center} are analytic; the convergence of Theorem~\ref{g5:th} and Proposition~\ref{g5:center} concerns the smoothed pressure, not the count.\\[3pt]
 Identical payoffs & Theorem~\ref{ep:density}, Corollaries~\ref{ep:rate} and~\ref{ep:jump} and Proposition~\ref{ep:layer} are analytic.\\[3pt]
-The correlation $-9/20$ & Propositions~\ref{prop:low5}, \ref{up:box} and~\ref{r5:ball} and Corollary~\ref{up:count} are computer assisted and partial.\\[3pt]
+The correlation $-9/20$ & Propositions~\ref{prop:low5}, \ref{up:box} and~\ref{r5:ball} and Corollary~\ref{up:count} are computer assisted and partial; Theorem~\ref{fixed:rate} and Corollary~\ref{fixed:interval} identify the typical rate and support share at $-9/20$ and on an open interval about it, using the computer-assisted comparisons of \cite{exact}.\\[3pt]
 Conditional rate & Theorems~\ref{th:main} and~\ref{th:strength} use hypothesis (H) and the computer-assisted scalar response of Theorem~\ref{thm:scalarresponse} near independence.\\[3pt]
 Computer-assisted bounds & Theorem~\ref{thm:certpath} and Propositions~\ref{prop:obstruction}, \ref{dual:cert} and~\ref{prop:branchcenter} concern a stationary branch, determinant tests and local curvature; Proposition~\ref{prop:cap} and Theorem~\ref{th:totalcap} rest on rational certificates at identical payoffs.\\
 \bottomrule
@@ -11943,7 +11951,7 @@ By Proposition~\ref{prop:fixed-endpoint} the remaining lower test is the strict 
  \min\{I(a_1)+I(a_2)-{\cal G}(a_1,a_2):
    \ |\mathbf a|\ge d,\quad |u_i|\le1-d\}
 \]
-on feasible moments for a sufficiently small fixed $d>0$. The gain is a continuous function there since all input and score terms are given by the marginal and cross moments. The two matrices need not agree or be transposes. At $-9/20$ the upper Hessian check in Proposition~\ref{dual:cert} also leaves a global problem. Neither a proof of these two comparisons there nor a feasible violating witness follows from the local checks.
+on feasible moments for a sufficiently small fixed $d>0$. The gain is a continuous function there since all input and score terms are given by the marginal and cross moments. The two matrices need not agree or be transposes. At $-9/20$ the upper Hessian check in Proposition~\ref{dual:cert} also requires a global argument. Neither comparison follows from the local checks; Section~\ref{fixed:sec} gives the identification that results from the two global comparisons proved with computer assistance in \cite{exact}.
 
 \partheading{Part IX}{The matching lower bound near zero sum}
 % ---- paper/tilts.tex ----
@@ -14770,7 +14778,7 @@ Since $1/s=O(\epsilon)$, $\nu=O(1)$ and $k=1/\sqrt 2+O(\epsilon)$, the Lipschitz
 In particular $\mathbb E x/s=1/\sqrt\pi+O(\epsilon)$. Dividing both coordinates by this last quantity couples $P_\epsilon$ to $P_0$ with root mean square error $O(\epsilon)$. Splitting on the sign of $G$ recovers the law in Theorem~\ref{thm:minus}.
 \end{proof}
 
-\partheading{Part XI}{Comparison bounds at the correlation $-9/20$}
+\partheading{Part XI}{The typical rate at the correlation $-9/20$}
 % ---- paper/b4_entropy.tex ----
 \section{A four-variable lower test at \texorpdfstring{$r=-9/20$}{r = -9/20}}\label{sec:entropy4}
 
@@ -14781,7 +14789,7 @@ Section~\ref{sec:fixed} without requiring
 exchangeable copies or equal couplings on the two sides. In particular we
 can remove a neighborhood of zero in just the two strategy overlaps,
 regardless of the other six moments. Section~\ref{sec:low5} will enlarge this neighborhood and
-restrict the remaining test to an explicit union of boxes.
+restrict the remaining test to an explicit union of boxes. The comparison in \cite{exact} then covers the rest of the domain by a different finite partition. We retain the preliminary strip proof because its uniformity near zero is essential to that argument.
 
 Use the $D=1$ stationary law at $r=-\rho=-9/20$, with
 $k=\rho\chi$, $l=(\lambda+k^2)^{1/2}$, $B=\nu-c$, $A=(h-kB)/l$.
@@ -15583,7 +15591,7 @@ rejects only the all-zero choice. Proposition~\ref{prop:low5}
 certifies strict negativity at this same point after choosing
 the overlap multipliers.
 
-\paragraph{Unresolved boxes and the missing step.}
+\paragraph{What the rectangular grid establishes.}
 The file \texttt{boxes.cpp} uses interval arithmetic as above.
 It encloses the logarithm by dyadic rescaling and 17 odd terms of
 the inverse hyperbolic tangent series with argument below $.21$
@@ -15597,31 +15605,16 @@ merged. Each row gives closed pairs of endpoints for $u_1,u_2$
 divided by $10^4$, then $p_+,|p_-|$ divided by $10$. Include
 both signs of $p_-$ and the image
 $(u_1,u_2,p_+)\mapsto(u_2,u_1,-p_+)$.
-Shared boundaries can occur in several boxes. These enclosures
-leave the strict maximum on that union open. A nonnegative upper
-enclosure is not a feasible violating coupling.
+Shared boundaries can occur in several boxes. This list records the limits of the two elementary tests. A nonnegative upper enclosure is not a feasible violating coupling. The proof of \cite[Theorem~5.4]{exact} uses a different covering, with a separate bound on each unordered pair of nodes; the two covers have different coordinates and counts.
 
-If the maximum on this union is negative, then together with
-Proposition~\ref{prop:low5}, the two exclusions of extreme overlaps
-and the removed boxes, Proposition~\ref{prop:four4} and
-Theorem~\ref{thm:strip4} imply strict comparison for every
-nonzero cross-moment vector in Proposition~\ref{prop:branchlower}. That
-proposition uses the two-field bounded approximations and the
-strict transfer and central tests of the computer-assisted Proposition~\ref{prop:branchcenter} and
-Theorem~\ref{thm:certpath}, at this very root. Its proof uses the spectral bound of Lemma~\ref{lem:Kspec} and the continuation in the proof of Theorem~\ref{thm:hardpair}. It needs the global comparison
-only for identical underlying noise. Applied to any deterministic
-$k_n/n\to p$, it would give, for each $\delta>0$,
-\[
- \Pr\{N_n(-9/20)\ge Z_{n,k_n}\ge e^{n(S-\delta)}\}\longrightarrow1
-\]
-for the exact count. This implication remains conditional.
+The companion \cite{exact} proves the strict information comparison for all nonzero cross moments at interior overlaps: near zero overlaps by Proposition~\ref{prop:four4} and Proposition~\ref{prop:low5}, at extreme overlaps by the exclusions of Section~\ref{sec:low5}, and elsewhere by its finite comparison. Proposition~\ref{prop:branchlower} then applies at the certified root, with the same untruncated law and identical underlying noise. That proposition uses the two-field bounded approximations and the strict transfer and central tests of the computer-assisted Proposition~\ref{prop:branchcenter} and Theorem~\ref{thm:certpath}; its proof uses the spectral bound of Lemma~\ref{lem:Kspec} and the continuation in the proof of Theorem~\ref{thm:hardpair}. Section~\ref{fixed:sec} gives the resulting count. Thus the retained boxes describe only the resolution of the rectangular calculation.
 
 % ---- paper/b4_upper.tex ----
 \section{A quantitative exclusion for the tower at \texorpdfstring{$r=-9/20$}{r = -9/20}}
 \label{up:section}
 For the upper bound we return to the two admissible kernels and
 the functional $\mathcal F_r$ of Theorem~\ref{th:tower}. The argument
-below is independent of the unresolved lower comparison. Write $F=\mathcal F_r$, $S=\mathcal S(-9/20)$ on the
+below is independent of the lower comparison. Write $F=\mathcal F_r$, $S=\mathcal S(-9/20)$ on the
 certified stationary branch, and $j=3-i$. The raw variables are
 \[
  s_i=(1+\|m_i\|_2^2)^{-1/2},\quad
@@ -16467,15 +16460,176 @@ Martingale convergence of the means and increasing relative
 entropy on the exhausting fields finish the proof.
 \end{proof}
 
-\paragraph{Outstanding global step.}
-It would suffice to prove that every tower competitor with
-$F\ge S$ and $\rho>10^{-5}$ admits multipliers making
-\eqref{r5:dual} nonpositive. For the count upper
-bound it suffices to control this complement directly in \eqref{tow:gap}.
-The entropy budget \eqref{up:budget} alone has not been shown to
-force $\rho\le10^{-5}$. The existence of a competitor outside
-this neighborhood remains undecided. A global upper comparison
-would still leave the lower test of Section~\ref{sec:low5}.
+\paragraph{From local to global.}
+The estimate on $\rho\le10^{-5}$ supplies an equality case. Its use
+outside this region would require a separate bound on the displacement.
+The argument in \cite{exact} changes the observations continuously.
+A strict upper estimate on the boundary of a moving ellipsoid
+keeps the projected moments inside it until a region of strict
+local comparison is reached. We describe the implication for the
+count next.
+
+% ---- paper/identified.tex ----
+\subsection{Identification at the certified interior point}\label{fixed:sec}
+
+Let $r_0=-9/20$. The compact minimum of Section~\ref{sec:fixed}
+and the upper problem of Section~\ref{sec:tower} pose different
+global questions. The first tests two copies of a particular
+conditional law against arbitrary couplings. The second tests
+an arbitrary pair of conditional laws on the two players'
+Gaussian spaces. Both are settled at $r_0$, with computer assistance,
+in our text \cite{exact}. We state exactly which conclusions from
+\cite{exact} we use. Its proofs use the preceding sections of this
+paper, independently of the present subsection.
+
+\paragraph{The global inputs.}
+In the $D=1$ normalization at $r_0$, let $S=\mathcal S(r_0)$ and
+$p$ be the stationary value and activity from
+Theorem~\ref{thm:certpath}, and put
+\[
+            v_*=(p,\nu/\sqrt{1+q},\nu/\sqrt{1+q}).
+\]
+The following are proved with computer assistance in \cite{exact},
+under the analytic inputs and the arithmetic hypotheses specified there.
+\begin{enumerate}
+ \item[(i)] $.1981269210<S<.1981269238$ and $.33469910<p<.33469922$
+ \cite[Proposition~5.2]{exact}.
+ \item[(ii)] The strict comparison \eqref{eq:hardstrict}, in the form
+ required in Proposition~\ref{prop:branchlower}, holds for all couplings
+ with $|u_i|<1$ and a nonzero cross moment on some side; in the notation
+ of Section~\ref{sec:fixed}, $\mathcal G(a_1,a_2)<I(a_1)+I(a_2)$ for
+ every feasible nonzero moment vector with $|u_i|<1$
+ (proof of \cite[Theorem~5.4]{exact}).
+ \item[(iii)] $\mathcal F_{r_0}(Q)\le S$ on the entire class \eqref{tow:class},
+ and up to null sets the stationary pair is the only pair with
+ $\mathcal F_{r_0}(Q)\ge S$ \cite[Theorem~2.1]{exact}. In particular
+ every maximizer has the triple $v_*$.
+ \item[(iv)] For each $\delta>0$ there are $b,h>0$ such that, for every $M>0$,
+ \[
+ \sup_{|r-r_0|\le h}
+ \Pr\Big\{\min_{|k/n-p|\le b}Z_{n,k}(r)<e^{n(S-\delta)}\Big\}=O_{\delta,M}(n^{-M})
+ \]
+ \cite[Corollary~5.5]{exact}. This follows from (ii) with
+ Proposition~\ref{prop:branchlower}, Theorem~\ref{th:vcon} and
+ Corollary~\ref{cor:vequi} for counts marked by the support size.
+\end{enumerate}
+
+For the lower test, Proposition~\ref{prop:low5} treats small
+overlaps uniformly. The companion proof covers the rest by
+a finite comparison on unordered pairs of nodes. Its largest
+upper enclosure is below $-3.15069\cdot10^{-6}$. The reduction
+allows different couplings on the two sides. For the upper test,
+one starts with the raw restrictions of Proposition~\ref{up:box}.
+The identity in Section~\ref{sec:towcoarse} permits a continuous
+change from affine to stationary observations while keeping the
+competing law fixed. All superlevel laws enter an initial
+ellipsoid. A strict bound along the entire moving boundary prevents
+a first contact, so each such law reaches a region of strict
+local comparison. This argument controls the asymmetric directions
+without a stability assumption on a competing law.
+
+\begin{theorem}[The ordinary count at correlation $-9/20$, computer assisted]\label{fixed:rate}
+Assume (i)--(iv). For every prescribed deterministic sequence $r_n\to r_0$,
+\[
+ a_n(r_n)\longrightarrow S,\qquad
+ L_n(r_n)\longrightarrow S
+ \quad\text{almost surely and in every finite }L^a.
+\]
+For every such sequence and every deterministic integer sequence
+$1\le k_n\le n$ with $k_n/n\to p$, $n^{-1}\log Z_{n,k_n}(r_n)\to S$
+almost surely. At $r_0$, for every fixed $\varepsilon>0$ there is $c>0$
+such that, with probability tending to one, the fraction of equilibria
+with $\|(k/n,t_1,t_2)-v_*\|_\infty\ge\varepsilon$ is at most $e^{-cn}$.
+Here $k$ is the common support size and $t_1,t_2$ are the ties of
+Theorem~\ref{th:tower}.
+\end{theorem}
+\begin{proof}
+By (ii) the hypothesis of Proposition~\ref{prop:branchlower} holds at
+$r_0$, a point covered by Proposition~\ref{prop:branchcenter}. Hence for
+every deterministic $k_n/n\to p$ and every $\delta>0$, with probability
+tending to one at $r_0$,
+\[
+           e^{n(S-\delta)}\le Z_{n,k_n}\le N_n .
+\]
+If $\Pr\{N_n\ge e^{n(S+\delta)}\}$ stayed bounded away from zero along
+a subsequence, Theorem~\ref{th:tower}, with no restriction on ties or
+support, would give a feasible pair with $\mathcal F_{r_0}\ge S+\delta$,
+contrary to (iii). Thus $L_n(r_0)\to S$ in probability, and
+$a_n(r_0)\to S$ since $0\le L_n\le\log4$. Corollary~\ref{cor:interior}
+now gives, for every deterministic $r_n\to r_0$ and all $a,D>0$,
+$\Pr\{|L_n(r_n)-S|>a\}=O(n^{-D})$. This proves almost sure convergence
+under any coupling across dimensions, convergence in every finite $L^a$
+and $a_n(r_n)\to S$.
+
+For the prescribed support sizes apply (iv) with $M=2$ for each of a
+countable sequence of tolerances $\delta$ decreasing to zero. Eventually
+$|r_n-r_0|\le h$ and $|k_n/n-p|\le b$, so the Borel--Cantelli lemma gives
+$\liminf_n n^{-1}\log Z_{n,k_n}(r_n)\ge S$ almost surely. The bound
+$Z_{n,k_n}\le N_n$ gives the upper limit.
+
+For the last statement let $E$ be the closed set of triples
+$(P,t_1,t_2)$ with $\|(P,t_1,t_2)-v_*\|_\infty\ge\varepsilon$. By (iii)
+every unrestricted maximizer has value $S>0$ and triple $v_*\notin E$,
+so Proposition~\ref{prop:towmax} gives $\sup_E\mathcal F_{r_0}<S$.
+Choose $0<c<S/2$ with $\sup_E\mathcal F_{r_0}<S-2c$. Theorem~\ref{th:tower}
+with $D_n=E$ shows that with probability tending to one fewer than
+$e^{n(S-2c)}$ equilibria have their triple in $E$. The lower bound
+above with $\delta=c$ gives $N_n\ge e^{n(S-c)}$ with probability tending
+to one. The fraction is then at most $e^{-cn}$.
+\end{proof}
+
+\begin{corollary}[An interval of identification, computer assisted]\label{fixed:interval}
+Assume (i)--(iv) and, in addition, the extension of both comparisons to
+nearby correlations in \cite[Theorem~14.1]{exact}. There is an open interval
+$I\subset(-3/5,0)$ containing $r_0$, whose length the proof does not give,
+with the following properties. For each $r\in I$ the typical rate $s(r)$
+exists and equals $\mathcal S(r)$, and the conclusion about the fraction
+of equilibria in Theorem~\ref{fixed:rate} holds at $r$ with the stationary
+triple $v_*(r)$ of the branch of Theorem~\ref{thm:certpath}. On $I$,
+\[
+       .05<s'(r)<.31,\qquad s''(r)<-.036,\qquad p_{\rm stat}'(r)<-.003 .
+\]
+The functions $a_n$ converge to $s$ uniformly on compact subsets of $I$.
+For every prescribed deterministic $r_n\to r\in I$, $L_n(r_n)\to s(r)$
+almost surely and in every finite $L^a$.
+\end{corollary}
+\begin{proof}
+By \cite[Theorem~14.1]{exact} and its proof there is such an interval on which, for
+each fixed $r$, the stationary pair uniquely maximizes $\mathcal F_r$ on
+\eqref{tow:class}, with value $\mathcal S(r)$, and the strict comparison
+required in Proposition~\ref{prop:branchlower} holds at the root of the
+branch (the paragraph on the lower comparison in that proof). There, in the
+lower problem compactness controls couplings away from the product law and
+strict curvature controls nearby moments; in the upper problem every
+sequence of competing laws approaching the maximum as $r\to r_0$ must
+approach the unique maximizing moments at $r_0$, where a strict local bound
+applies at the varying parameters. The argument of
+Theorem~\ref{fixed:rate} at each fixed $r\in I$ gives $L_n(r)\to\mathcal S(r)$
+in probability and the statement about the fraction of equilibria.
+Hence $s=\mathcal S$ on the open set $I$. By Theorem~\ref{thm:certpath}
+the function $\mathcal S$ is real analytic there, so $s'=\mathcal S'$ and
+$s''=\mathcal S''$ on $I$, and the three bounds are those of
+Theorem~\ref{thm:certpath}, which hold on $[-3/5,1]\supset I$.
+Pointwise convergence on $I$ and the equicontinuity of
+Corollary~\ref{cor:vequi} give uniform convergence on each compact
+subinterval by a finite net. Corollary~\ref{cor:interior} gives the last
+assertion.
+\end{proof}
+
+\paragraph{Three sampling rules.}
+At $r_0$ we can now distinguish all three exponents
+without an unspecified ordinary-game limit. Theorem~\ref{fixed:rate},
+Theorem~\ref{th:growth} and Theorem~\ref{intro:weighted} give
+\[
+         \mathcal S(r_0)=s(r_0)<\beta(r_0)<c_\star(r_0).
+\]
+The first is seen in a typical game, the middle describes growth
+of the mean count, and the last is seen in a game drawn with
+probability proportional to its count. In particular, averaging
+games after selecting an equilibrium uniformly within each game
+gives support fraction converging in probability to $p$.
+The statement about the proportion does not exclude exceptional
+equilibria in an individual game.
 
 \clearpage
 % ---- paper/limits.tex ----
@@ -16495,10 +16649,10 @@ Sufficiency follows from Theorem~\ref{th:vcon} and necessity from boundedness. T
 \paragraph{Comparing arbitrarily distant dimensions.}
 The quantitative comparison \eqref{main:osc} reduces the convergence of $a_n(r)$ to an integrated negative part. A vanishing bound on a dense set of correlations would suffice: by \cite[Corollary~8.1]{concentration}, convergence of $a_n$ on a dense subset of $(-1,1)$ is equivalent to uniform convergence on $[-1,1]$, including $r=1$. At fixed positive smoothing Theorem~\ref{g5:th} gives a direct result in the high-noise range: the smoothed pressure converges when $(1-s^2)(1+|r|)\le s^2$, and by Proposition~\ref{g5:center} slightly beyond. At smaller noise it would suffice to prove \eqref{g5:pc} along a sequence of smoothing levels decreasing to zero, with the cutoffs chosen as in Corollary~\ref{gl:osc}. Section~\ref{g5:rare} gives a weaker test involving only two multipliers and allowing exceptional interpolation parameters. The obstruction at the end of Section~\ref{gl:section} concerns a pointwise sign. An estimate after averaging remains possible.
 
-\paragraph{A test at $r=-9/20$.} At this point, the lower comparison reduces to the attained compact minimum in Section~\ref{sec:fixed}. For the upper comparison a sufficient condition is that \eqref{tow:gap} be nonpositive on the remaining admissible class. This includes negative ties. Attainment and the local test alone leave possible distant optimizers. The method here proves the necessary upper exclusion close to zero sum by restricting tower competitors and then using \eqref{tow:old}. The unrestricted inequality \eqref{dual:test} on arbitrary projected moments remains open.
+\paragraph{A test at $r=-9/20$.} At this point, the lower comparison reduces to the attained compact minimum in Section~\ref{sec:fixed}. For the upper comparison a sufficient condition is that \eqref{tow:gap} be nonpositive on the remaining admissible class. This includes negative ties. Attainment and the local test alone leave possible distant optimizers. The method here proves the necessary upper exclusion close to zero sum by restricting tower competitors and then using \eqref{tow:old}. The unrestricted inequality \eqref{dual:test} on arbitrary projected moments remains open. Both comparisons are proved at this point, by other routes and with computer assistance, in \cite[Theorems~2.1 and~5.4]{exact}; Section~\ref{fixed:sec} draws the consequences.
 
-\paragraph{Identifying the stationary rate at $r=-9/20$.}
-Part~XI gives computer-assisted partial results on both comparisons. Corollary~\ref{up:count} bounds $\limsup_n a_n(-9/20)$ strictly below $.202618$, while the stationary value $\mathcal S(-9/20)$ exceeds $.19785$. These bounds concern different quantities. For the lower comparison, Proposition~\ref{prop:low5} covers $0<\max_i|u_i|\le1/50$ uniformly in the two outer multipliers. The finite enclosure removes $697{,}181$ of $2{,}193{,}560$ representative boxes. A strict estimate is still needed on the remaining $1{,}496{,}379$. For the upper comparison, a competitor at or above $\mathcal S(-9/20)$ must have positive raw ties and support fraction in $(.298,.403)$ by Proposition~\ref{up:box}. Proposition~\ref{r5:ball} treats a projected neighborhood of radius $10^{-5}$. The remaining region can still contain asymmetric pairs. A proof must control those pairs as well.
+\paragraph{What the interior identification gives.}
+Theorem~\ref{fixed:rate} determines the typical rate at $r_0=-9/20$, conditionally on the computer-assisted comparisons of \cite{exact}. In particular the gap from the mean exponent at that correlation is $\beta(r_0)-\mathcal S(r_0)>0$ by Theorem~\ref{th:growth}. The upper estimate now equals the stationary value; it comes from the comparison on the full class of tower laws in \cite[Theorem~2.1]{exact} and replaces the preliminary bound $\limsup_n a_n(-9/20)<.202618$ of Corollary~\ref{up:count}. The methods of Part~XI alone leave the lower comparison open on $1{,}496{,}379$ boxes and the upper comparison outside a projected neighborhood of radius $10^{-5}$. Corollary~\ref{fixed:interval} proves that identification persists on an open interval about $r_0$, without estimating its endpoints. The branch on $[-3/5,1]$ is locally unique as a solution of the stationary equations. Extending the count formula over that segment would require the global comparisons at other parameters.
 
 \paragraph{The stationary path and the other endpoint.} Under (H) the separate local identification of Theorem~\ref{th:main} gives $s'(0)>0$, $s''(0)<0$ and $p'(0)<0$. It remains conditional on (H) and computer assisted. No assertion of global monotonicity, global concavity or a phase transition follows from the continuation table. At $+1$, the computer-assisted Theorem~\ref{th:totalcap} and Proposition~\ref{prop:cap} apply to dense mixed supports as well as the sparse ones. The conditional row refresh degenerates there, and identification of that rate remains open (see the paragraph on the common-payoff endpoint below). Berg and Weigt \cite{bw} and Berg \cite{berg} predict that exponentially many equilibria with vanishing support fraction exist exactly for correlations above about $-0.58$; our small-support results cover $r\ge0$.
 
@@ -16524,9 +16678,9 @@ In the critical window $n(1+r_n)\to2z>0$, Theorem~\ref{thm:minus} determines the
 
 {\sloppy The modeling work in this paper was carried out by the author with the use of two AI systems, \mbox{Astra~6.3} (OpenAI) and \mbox{Claude Fable~5.2} (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable~5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
-\textbf{Status of the claims:} \emph{Proved in the text, without computer assistance and without (H):} Theorem~\ref{th:growth}, with Theorems~\ref{thm:negative}, \ref{th:linear}, \ref{th:quality} and Corollary~\ref{cor:uniformfine} on which it rests; the mean exponent and its properties (Theorems~\ref{thm:annealed}, \ref{thm:anneal-symmetric} and~\ref{thm:biased}, Proposition~\ref{prop:concavity}, Lemma~\ref{lem:jacbounds}); the zero-sum window (Theorem~\ref{thm:minus}, Lemma~\ref{lem:dwindow}); Proposition~\ref{prop:pure}; Lemma~\ref{lem:qpressure} and Corollaries~\ref{cor:sharpselection} and~\ref{cor:criticalcut}; the concentration results (Theorems~\ref{th:vcon} and~\ref{th:vexp}, Corollaries~\ref{cor:vequi} and~\ref{cor:interior}); Corollaries~\ref{cor:negperturb} and~\ref{cor:negslope}; Theorem~\ref{thm:sharpminus} with Proposition~\ref{prop:oneupper} and Corollaries~\ref{cor:sharpcluster}, \ref{cor:third} and~\ref{cor:secondnorm}, which are iterated asymptotics whose constants are not computed; Theorems~\ref{th:linendpoint}, \ref{th:sparsefine} and~\ref{th:sparse} and Lemmas~\ref{lem:enddensityobs}, \ref{lem:endlocal} and~\ref{lem:enddelete}; the support profile (Theorem~\ref{th:profilegap}, Corollary~\ref{cor:profedge}); Proposition~\ref{prop:fixed-endpoint}, whose last sentence uses the computer-assisted Theorem~\ref{thm:certpath}; the transfer and rotation tools (Theorems~\ref{th:ct}, \ref{th:signed} and~\ref{th:oneaxis}, Lemmas~\ref{lem:ctdet}, \ref{lem:rotation} and~\ref{lem:Kspec}); Proposition~\ref{prop:scalarstationary}, an identity for the scalar equations; Theorem~\ref{thm:hardpair}, Lemma~\ref{lem:hardapprox} and Proposition~\ref{dual:prop}, under the hypotheses they state; Theorem~\ref{thm:scalar-edge}, a statement about the scalar equations with constants from the implicit function theorem; the count-weighted law (Theorem~\ref{intro:weighted}, with Theorems~\ref{f5:main} and~\ref{f5:weighted} and Corollaries~\ref{f5:threshold} and~\ref{f5:cont}); the dimension comparisons (Theorems~\ref{sc:fracthm}, \ref{sc:stop}, \ref{gl:block} and~\ref{gl:quant}, Corollaries~\ref{sc:mod} and~\ref{gl:osc}, Propositions~\ref{prop:r4det} and~\ref{gl:pressure}, Lemma~\ref{gl:noise} and the inequality \eqref{main:osc}); Theorem~\ref{g5:th}, whose second assertion is conditional on \eqref{g5:pc}, which is not proved, and Proposition~\ref{g5:center}, whose convergence concerns the smoothed pressure, not the count; at identical payoffs Theorems~\ref{rot:main}, \ref{ep:robust} and~\ref{ep:density}, Corollaries~\ref{rot:ob}, \ref{ep:rate} and~\ref{ep:jump}, Propositions~\ref{rot:mass} (whose bound $.3615$ is that of the computer-assisted Theorem~\ref{th:totalcap}), \ref{prop:pin} and~\ref{ep:layer}, and Lemma~\ref{ep:smallval}; at $r=-9/20$ Lemma~\ref{lem:rotate4} and Proposition~\ref{prop:four4}, whose strict form uses the computer-assisted Theorem~\ref{thm:strip4}; and the exact law near zero sum, Theorem~\ref{th:zero-law}. Its proof uses Corollary~\ref{cor:criticalcut}, Theorem~\ref{th:vcon}, Theorems~\ref{thm:tilt-branch}, \ref{th:count}, \ref{th:tower}, \ref{r3:edge-curv} and~\ref{r3:uniform-theorem}, Corollary~\ref{cor:peak}, Lemmas~\ref{lem:cubic-layer}, \ref{lem:cubic-small}, \ref{lem:bridge} and~\ref{lem:hidden}, Propositions~\ref{prop:faroverlap}, \ref{prop:towmax}, \ref{pr:towcomp} and~\ref{r3:second-lemma}, and, through Theorem~\ref{th:count}, the proofs of Propositions~\ref{prop:branchcenter} and~\ref{prop:branchlower} (which by the scope paragraph after Proposition~\ref{prop:branchlower} apply to the tilted laws without computer assistance and without (H)), Theorem~\ref{thm:hardpair}, the construction of Lemma~\ref{lem:approx}, Lemmas~\ref{lem:rotation} and~\ref{lem:Kspec} and Theorem~\ref{thm:negative}; all of these are analytic. Theorems~\ref{th:window} and~\ref{th:exactprofile} and Corollary~\ref{cor:commonlimit} refine it and are analytic as well. The interval of Theorem~\ref{th:zero-law} is existential, and the constants in its $O$-terms are not computed. No numerical value enters its proof; the programs \texttt{algebra.py}, \texttt{edge\_check.py} and \texttt{check\_tower.py} confirm, in exact arithmetic, algebra that the text writes out. \emph{Proved with exact rational arithmetic:} the finite inequalities of Corollary~\ref{cor:sep} and Section~\ref{sec:oldbox} (\texttt{separation.py}); the separation of Corollary~\ref{cor:sep} from the typical count at zero also uses Theorem~1 of \cite{gaussian}, which is proved there with computer assistance. \emph{Proved with computer assistance:} Theorem~\ref{thm:scalarresponse}, the enclosures at $r=0$, including $0.12867233720<\mathcal S'(0)<0.12867233721$ for the slope of the stationary branch (\texttt{response.cpp}); Theorem~\ref{thm:certpath}, the stationary branch on $[-0.60,1]$, a statement about the equations and not about the count (\texttt{certify.cpp}, \texttt{path.cpp}, \texttt{gauss\_check.py}); Proposition~\ref{prop:branchcenter}, which uses Theorem~\ref{thm:certpath} (its proof, through the scope paragraph after Proposition~\ref{prop:branchlower}, applies without computer assistance to the tilted laws); Proposition~\ref{prop:obstruction} (\texttt{obstruction.cpp}) and Proposition~\ref{dual:cert} (\texttt{dual\_moments.cpp}, \texttt{dual\_check.py}), at the three points $r=-9/20,-1/4,2/5$ only; Proposition~\ref{prop:cap} and Theorem~\ref{th:totalcap} at identical payoffs, whose numerical inequalities are rational certificates (\texttt{cap.py}, \texttt{total\_cap.py}); the bound $.3608$ lies only about $3.5\cdot10^{-5}$ above the maximum $.360765$ of the certified objective; at $r=-9/20$, Lemma~\ref{lem:subg4} (\texttt{variance.py}) and Theorem~\ref{thm:strip4}, which also uses Theorem~\ref{thm:certpath} and the anchor inputs (\texttt{anchor.py}, \texttt{audit\_inputs.py}); Proposition~\ref{prop:low5} (\texttt{quad.py} with the interval enclosures of \texttt{table.py}, \texttt{envelope.cpp} and \texttt{marginal.cpp}, checked by \texttt{verify.py}); Proposition~\ref{up:box} and Corollaries~\ref{up:first}, \ref{up:residual} and~\ref{up:count} (\texttt{check\_upper.py}, from the output of the branch certificate; Corollary~\ref{up:count} also uses Theorem~\ref{th:tower}); Proposition~\ref{r5:ball} and Corollary~\ref{r5:equal} (\texttt{upper/certify.py}); and Proposition~\ref{r5:hidpr}, whose proof uses Proposition~\ref{r5:ball} and the bound $\sigma_0<.96$ of Theorem~\ref{thm:certpath}. These results at $r=-9/20$ are partial: they do not identify the typical rate there. \emph{Conditional on (H) and computer assisted:} Theorems~\ref{th:main} and~\ref{th:strength}, and the inputs Theorem~\ref{th:paircorr}, Proposition~\ref{up:prop} and Lemma~\ref{lem:approx} (whose construction is used without (H) for the tilted laws, Section~\ref{sec:count}). Hypothesis (H) consists of results proved with computer assistance in \cite{gaussian} (its Lemma~4, Theorem~5, Lemmas~10--11 and the exterior comparisons of its Sections~3 and~7); the theorems are conditional on the correctness of those certificates and of their arithmetic assumptions, and they also use Theorem~\ref{thm:scalarresponse}. \emph{Conditional on a stated extra hypothesis:} Proposition~\ref{prop:branchlower}. Near zero sum that hypothesis is proved for the tilted laws (Section~\ref{sec:pair}), which gives Theorem~\ref{th:count}; on the certified segment it is proved only near the overlap boundary (Proposition~\ref{prop:fixed-endpoint}) and near zero cross moments (Section~\ref{sec:fixed}), and whether it holds there in general is open. \emph{Numerical observations only:} the table and Figure~\ref{fig:signed} of Section~\ref{sec:limits}, the table of tilted solutions and the floating-point diagnostics listed in Appendix~\ref{sec:verification}.
+\textbf{Status of the claims:} \emph{Proved in the text, without computer assistance and without (H):} Theorem~\ref{th:growth}, with Theorems~\ref{thm:negative}, \ref{th:linear}, \ref{th:quality} and Corollary~\ref{cor:uniformfine} on which it rests; the mean exponent and its properties (Theorems~\ref{thm:annealed}, \ref{thm:anneal-symmetric} and~\ref{thm:biased}, Proposition~\ref{prop:concavity}, Lemma~\ref{lem:jacbounds}); the zero-sum window (Theorem~\ref{thm:minus}, Lemma~\ref{lem:dwindow}); Proposition~\ref{prop:pure}; Lemma~\ref{lem:qpressure} and Corollaries~\ref{cor:sharpselection} and~\ref{cor:criticalcut}; the concentration results (Theorems~\ref{th:vcon} and~\ref{th:vexp}, Corollaries~\ref{cor:vequi} and~\ref{cor:interior}); Corollaries~\ref{cor:negperturb} and~\ref{cor:negslope}; Theorem~\ref{thm:sharpminus} with Proposition~\ref{prop:oneupper} and Corollaries~\ref{cor:sharpcluster}, \ref{cor:third} and~\ref{cor:secondnorm}, which are iterated asymptotics whose constants are not computed; Theorems~\ref{th:linendpoint}, \ref{th:sparsefine} and~\ref{th:sparse} and Lemmas~\ref{lem:enddensityobs}, \ref{lem:endlocal} and~\ref{lem:enddelete}; the support profile (Theorem~\ref{th:profilegap}, Corollary~\ref{cor:profedge}); Proposition~\ref{prop:fixed-endpoint}, whose last sentence uses the computer-assisted Theorem~\ref{thm:certpath}; the transfer and rotation tools (Theorems~\ref{th:ct}, \ref{th:signed} and~\ref{th:oneaxis}, Lemmas~\ref{lem:ctdet}, \ref{lem:rotation} and~\ref{lem:Kspec}); Proposition~\ref{prop:scalarstationary}, an identity for the scalar equations; Theorem~\ref{thm:hardpair}, Lemma~\ref{lem:hardapprox} and Proposition~\ref{dual:prop}, under the hypotheses they state; Theorem~\ref{thm:scalar-edge}, a statement about the scalar equations with constants from the implicit function theorem; the count-weighted law (Theorem~\ref{intro:weighted}, with Theorems~\ref{f5:main} and~\ref{f5:weighted} and Corollaries~\ref{f5:threshold} and~\ref{f5:cont}); the dimension comparisons (Theorems~\ref{sc:fracthm}, \ref{sc:stop}, \ref{gl:block} and~\ref{gl:quant}, Corollaries~\ref{sc:mod} and~\ref{gl:osc}, Propositions~\ref{prop:r4det} and~\ref{gl:pressure}, Lemma~\ref{gl:noise} and the inequality \eqref{main:osc}); Theorem~\ref{g5:th}, whose second assertion is conditional on \eqref{g5:pc}, which is not proved, and Proposition~\ref{g5:center}, whose convergence concerns the smoothed pressure, not the count; at identical payoffs Theorems~\ref{rot:main}, \ref{ep:robust} and~\ref{ep:density}, Corollaries~\ref{rot:ob}, \ref{ep:rate} and~\ref{ep:jump}, Propositions~\ref{rot:mass} (whose bound $.3615$ is that of the computer-assisted Theorem~\ref{th:totalcap}), \ref{prop:pin} and~\ref{ep:layer}, and Lemma~\ref{ep:smallval}; at $r=-9/20$ Lemma~\ref{lem:rotate4} and Proposition~\ref{prop:four4}, whose strict form uses the computer-assisted Theorem~\ref{thm:strip4}; and the exact law near zero sum, Theorem~\ref{th:zero-law}. Its proof uses Corollary~\ref{cor:criticalcut}, Theorem~\ref{th:vcon}, Theorems~\ref{thm:tilt-branch}, \ref{th:count}, \ref{th:tower}, \ref{r3:edge-curv} and~\ref{r3:uniform-theorem}, Corollary~\ref{cor:peak}, Lemmas~\ref{lem:cubic-layer}, \ref{lem:cubic-small}, \ref{lem:bridge} and~\ref{lem:hidden}, Propositions~\ref{prop:faroverlap}, \ref{prop:towmax}, \ref{pr:towcomp} and~\ref{r3:second-lemma}, and, through Theorem~\ref{th:count}, the proofs of Propositions~\ref{prop:branchcenter} and~\ref{prop:branchlower} (which by the scope paragraph after Proposition~\ref{prop:branchlower} apply to the tilted laws without computer assistance and without (H)), Theorem~\ref{thm:hardpair}, the construction of Lemma~\ref{lem:approx}, Lemmas~\ref{lem:rotation} and~\ref{lem:Kspec} and Theorem~\ref{thm:negative}; all of these are analytic. Theorems~\ref{th:window} and~\ref{th:exactprofile} and Corollary~\ref{cor:commonlimit} refine it and are analytic as well. The interval of Theorem~\ref{th:zero-law} is existential, and the constants in its $O$-terms are not computed. No numerical value enters its proof; the programs \texttt{algebra.py}, \texttt{edge\_check.py} and \texttt{check\_tower.py} confirm, in exact arithmetic, algebra that the text writes out. \emph{Proved with exact rational arithmetic:} the finite inequalities of Corollary~\ref{cor:sep} and Section~\ref{sec:oldbox} (\texttt{separation.py}); the separation of Corollary~\ref{cor:sep} from the typical count at zero also uses Theorem~1 of \cite{gaussian}, which is proved there with computer assistance. \emph{Proved with computer assistance:} Theorem~\ref{thm:scalarresponse}, the enclosures at $r=0$, including $0.12867233720<\mathcal S'(0)<0.12867233721$ for the slope of the stationary branch (\texttt{response.cpp}); Theorem~\ref{thm:certpath}, the stationary branch on $[-0.60,1]$, a statement about the equations and not about the count (\texttt{certify.cpp}, \texttt{path.cpp}, \texttt{gauss\_check.py}); Proposition~\ref{prop:branchcenter}, which uses Theorem~\ref{thm:certpath} (its proof, through the scope paragraph after Proposition~\ref{prop:branchlower}, applies without computer assistance to the tilted laws); Proposition~\ref{prop:obstruction} (\texttt{obstruction.cpp}) and Proposition~\ref{dual:cert} (\texttt{dual\_moments.cpp}, \texttt{dual\_check.py}), at the three points $r=-9/20,-1/4,2/5$ only; Proposition~\ref{prop:cap} and Theorem~\ref{th:totalcap} at identical payoffs, whose numerical inequalities are rational certificates (\texttt{cap.py}, \texttt{total\_cap.py}); the bound $.3608$ lies only about $3.5\cdot10^{-5}$ above the maximum $.360765$ of the certified objective; at $r=-9/20$, Lemma~\ref{lem:subg4} (\texttt{variance.py}) and Theorem~\ref{thm:strip4}, which also uses Theorem~\ref{thm:certpath} and the anchor inputs (\texttt{anchor.py}, \texttt{audit\_inputs.py}); Proposition~\ref{prop:low5} (\texttt{quad.py} with the interval enclosures of \texttt{table.py}, \texttt{envelope.cpp} and \texttt{marginal.cpp}, checked by \texttt{verify.py}); Proposition~\ref{up:box} and Corollaries~\ref{up:first}, \ref{up:residual} and~\ref{up:count} (\texttt{check\_upper.py}, from the output of the branch certificate; Corollary~\ref{up:count} also uses Theorem~\ref{th:tower}); Proposition~\ref{r5:ball} and Corollary~\ref{r5:equal} (\texttt{upper/certify.py}); and Proposition~\ref{r5:hidpr}, whose proof uses Proposition~\ref{r5:ball} and the bound $\sigma_0<.96$ of Theorem~\ref{thm:certpath}. These results at $r=-9/20$ are partial: by themselves they do not identify the typical rate there. \emph{Proved using the computer-assisted results of \cite{exact}:} Theorem~\ref{fixed:rate}, which uses \cite[Proposition~5.2, Theorems~2.1 and~5.4 and Corollary~5.5]{exact}, and Corollary~\ref{fixed:interval}, which uses in addition \cite[Theorem~14.1]{exact}, an existence statement with no numerical length of the interval. \emph{Conditional on (H) and computer assisted:} Theorems~\ref{th:main} and~\ref{th:strength}, and the inputs Theorem~\ref{th:paircorr}, Proposition~\ref{up:prop} and Lemma~\ref{lem:approx} (whose construction is used without (H) for the tilted laws, Section~\ref{sec:count}). Hypothesis (H) consists of results proved with computer assistance in \cite{gaussian} (its Lemma~4, Theorem~5, Lemmas~10--11 and the exterior comparisons of its Sections~3 and~7); the theorems are conditional on the correctness of those certificates and of their arithmetic assumptions, and they also use Theorem~\ref{thm:scalarresponse}. \emph{Conditional on a stated extra hypothesis:} Proposition~\ref{prop:branchlower}. Near zero sum that hypothesis is proved for the tilted laws (Section~\ref{sec:pair}), which gives Theorem~\ref{th:count}; on the certified segment it is proved here only near the overlap boundary (Proposition~\ref{prop:fixed-endpoint}) and near zero cross moments (Section~\ref{sec:fixed}); at $r=-9/20$ it is proved with computer assistance in \cite[Theorem~5.4]{exact}, and on an open interval about $-9/20$ in \cite[Theorem~14.1]{exact}; whether it holds elsewhere on the segment in general is open. \emph{Numerical observations only:} the table and Figure~\ref{fig:signed} of Section~\ref{sec:limits}, the table of tilted solutions and the floating-point diagnostics listed in Appendix~\ref{sec:verification}.
 
-\textbf{Limits:} The payoffs are Gaussian, with one correlation $r$ within each cell and independence across cells. The typical rate is identified on a neighborhood of $r=0$ under (H), and without (H) on an interval $0<1+r<\epsilon_0$ near zero sum; the size of neither interval is computed. At other fixed correlations the existence of the typical rate and its value are open (for $|r|<1$, by Theorem~\ref{th:vcon}, existence is equivalent to convergence of $\mathbb E L_n$; by \cite[Corollary~8.1]{concentration} the same holds on $[-1,1]$, including $r=1$), and so are global monotonicity and concavity of the typical rate. At $r=-9/20$ the strict lower comparison is open on $1{,}496{,}379$ boxes and the upper comparison outside a projected neighborhood of radius $10^{-5}$. The convergence results of Section~\ref{g5:sec} concern a smoothed pressure at strong smoothing, not the count. The interval proofs on $[-0.60,1]$ concern the stationary equations, not the count. Near zero sum the expansions of Theorem~\ref{th:zero-law} hold at each fixed small $\epsilon=1+r$, and those of Theorem~\ref{thm:sharpminus} are iterated limits (first $n\to\infty$, then $\epsilon\to0$); in both the constants are not computed. At identical payoffs the certified bound $.3608$ exceeds the maximum $.360765$ of the objective it majorizes by only about $3.5\cdot10^{-5}$, so a replay with less sharp arithmetic can fail. The computer-assisted steps are interval computations with directed rounding (GNU MPFR), rational arithmetic and error bounds proved in the text; they are not formal proofs. The programs establish the stated inequalities under their arithmetic and analytic assumptions (IEEE-754 binary64 arithmetic with rounding to nearest, correctly rounded square roots, gradual underflow and no reassociation of floating-point operations); they do not check the probabilistic arguments, the symbolic reductions or the error proofs. Some steps are written in compressed form; we found no false step in them, but a reader may want them expanded: the uniform exponential tightness and the H\"older argument in the proof of Lemma~\ref{lem:qpressure} and the proof of Corollary~\ref{cor:criticalcut}; in Section~\ref{sec:linear}, the determinant floor, the joint tail bound and the order of choices for holomorphy; in Section~\ref{sec:paircorr}, the nearly parallel region and the uniform convergence of the pair test as the two noise copies become identical; the large-deviation bound for the empirical pair law in Section~\ref{sec:hardpair}; in Section~\ref{sec:linendpoint}, the Taylor rules of the two-copy limit and the min-max argument for \eqref{eq:enddetpin}; the measurability in the dual formula of Section~\ref{sec:fixed}; in Part~III, the dyadic summation of Section~\ref{sec:vexp} under the power tilt in the proof of Theorem~\ref{f5:main}; in Part~XI, the truncation and prefix bookkeeping in the proof of Proposition~\ref{r5:hidpr}; and in Part~X, the counting step in the proof of Theorem~\ref{th:tower} (also used by Corollary~\ref{up:count}) and the compactness step of Proposition~\ref{prop:towmax}, the bookkeeping behind \eqref{tow:old}, the entries of the curvature table in the proof of Theorem~\ref{r3:edge-curv} (computed symbolically by \texttt{edge\_check.py}), the smoothness up to $t=0$ and the positivity of $W_t$ in the proof of Theorem~\ref{r3:uniform-theorem}, the envelope bounds in the proof of Proposition~\ref{r3:second-lemma} and the tightness step in Lemma~\ref{lem:hidden}. The certificate of Theorem~\ref{thm:certpath} has little slack on its leftmost patch (about 1 percent; Section~\ref{sec:certpath}). The proof is not machine-checked in full.
+\textbf{Limits:} The payoffs are Gaussian, with one correlation $r$ within each cell and independence across cells. The typical rate is identified on a neighborhood of $r=0$ under (H), and without (H) on an interval $0<1+r<\epsilon_0$ near zero sum; the size of neither interval is computed. At other fixed correlations, outside the open interval about $-9/20$ of Corollary~\ref{fixed:interval}, the existence of the typical rate and its value are open (for $|r|<1$, by Theorem~\ref{th:vcon}, existence is equivalent to convergence of $\mathbb E L_n$; by \cite[Corollary~8.1]{concentration} the same holds on $[-1,1]$, including $r=1$), and so are global monotonicity and concavity of the typical rate. At $r=-9/20$ the methods of this text alone leave the strict lower comparison open on $1{,}496{,}379$ boxes and the upper comparison outside a projected neighborhood of radius $10^{-5}$; both comparisons are completed with computer assistance in \cite{exact}, on which Theorem~\ref{fixed:rate} and Corollary~\ref{fixed:interval} depend. The length of the interval of Corollary~\ref{fixed:interval} is not computed. The convergence results of Section~\ref{g5:sec} concern a smoothed pressure at strong smoothing, not the count. The interval proofs on $[-0.60,1]$ concern the stationary equations, not the count; on this segment the count is identified with the stationary value only near $r=0$, under (H) (Theorem~\ref{th:main}), and, through \cite{exact}, at $-9/20$ and on the interval of Corollary~\ref{fixed:interval}. Near zero sum the expansions of Theorem~\ref{th:zero-law} hold at each fixed small $\epsilon=1+r$, and those of Theorem~\ref{thm:sharpminus} are iterated limits (first $n\to\infty$, then $\epsilon\to0$); in both the constants are not computed. At identical payoffs the certified bound $.3608$ exceeds the maximum $.360765$ of the objective it majorizes by only about $3.5\cdot10^{-5}$, so a replay with less sharp arithmetic can fail. The computer-assisted steps are interval computations with directed rounding (GNU MPFR), rational arithmetic and error bounds proved in the text; they are not formal proofs. The programs establish the stated inequalities under their arithmetic and analytic assumptions (IEEE-754 binary64 arithmetic with rounding to nearest, correctly rounded square roots, gradual underflow and no reassociation of floating-point operations); they do not check the probabilistic arguments, the symbolic reductions or the error proofs. Some steps are written in compressed form; we found no false step in them, but a reader may want them expanded: the uniform exponential tightness and the H\"older argument in the proof of Lemma~\ref{lem:qpressure} and the proof of Corollary~\ref{cor:criticalcut}; in Section~\ref{sec:linear}, the determinant floor, the joint tail bound and the order of choices for holomorphy; in Section~\ref{sec:paircorr}, the nearly parallel region and the uniform convergence of the pair test as the two noise copies become identical; the large-deviation bound for the empirical pair law in Section~\ref{sec:hardpair}; in Section~\ref{sec:linendpoint}, the Taylor rules of the two-copy limit and the min-max argument for \eqref{eq:enddetpin}; the measurability in the dual formula of Section~\ref{sec:fixed}; in Part~III, the dyadic summation of Section~\ref{sec:vexp} under the power tilt in the proof of Theorem~\ref{f5:main}; in Part~XI, the truncation and prefix bookkeeping in the proof of Proposition~\ref{r5:hidpr}; and in Part~X, the counting step in the proof of Theorem~\ref{th:tower} (also used by Corollary~\ref{up:count}) and the compactness step of Proposition~\ref{prop:towmax}, the bookkeeping behind \eqref{tow:old}, the entries of the curvature table in the proof of Theorem~\ref{r3:edge-curv} (computed symbolically by \texttt{edge\_check.py}), the smoothness up to $t=0$ and the positivity of $W_t$ in the proof of Theorem~\ref{r3:uniform-theorem}, the envelope bounds in the proof of Proposition~\ref{r3:second-lemma} and the tightness step in Lemma~\ref{lem:hidden}. The certificate of Theorem~\ref{thm:certpath} has little slack on its leftmost patch (about 1 percent; Section~\ref{sec:certpath}). The proof is not machine-checked in full.
 
 {\sloppy\textbf{Programs and saved outputs:} The programs and their saved outputs are at \url{\repourl}, in the folders \texttt{code} and \texttt{results}; the file \texttt{README.md} there gives the command for each program, the environment and the run times, and \texttt{replay.sh} runs them by target. The C++ programs use C++17, and those of the earlier parts also OpenMP and GNU MPFR; the Python programs use NumPy, SciPy, SymPy and Matplotlib. Appendix~\ref{sec:verification} lists the programs and what each one checks.\par}
 
@@ -16901,15 +17055,15 @@ For the independent input, the original programs reproduced all seven text files
 
 The continuation verifier uses 83 consecutive intervals, 1,992 nodes, 82 joins and four anchor identifications. The optional \texttt{predictors} run regenerates proposals. Their accuracy is checked in the interval proof, independently of the generating method. For the optimized upper bound, the six curvature inequalities use outward enclosures followed by exact rational tests. See Sections~\ref{sec:certpath} and~\ref{sec:upperdual} for the underlying estimates and the distinction between fixed and optimized multipliers.
 
-The \texttt{gaussian} target uses an unmodified checkout of the v1.1 release of \cite{gaussian} (its programs are unchanged in version 1.2), checked against SHA-256 values recorded in the package. Arithmetic and software requirements are in \texttt{README.md}. The tests of selected low-dimensional identities, regressions, quadrature and finite differences help a reader check the proofs. The probability limits, geometric arguments, cutoff estimates and global exclusions require mathematical justification beyond these tests.
+The \texttt{gaussian} target uses an unmodified checkout of the v1.1 release of \cite{gaussian} (its programs are unchanged in versions 1.2 and 1.3), checked against SHA-256 values recorded in the package. Arithmetic and software requirements are in \texttt{README.md}. The tests of selected low-dimensional identities, regressions, quadrature and finite differences help a reader check the proofs. The probability limits, geometric arguments, cutoff estimates and global exclusions require mathematical justification beyond these tests.
 
-The \texttt{comparisons} target runs the certificates at $r=-9/20$ described below and the tests of determinant, projection and endpoint formulas. The programs in \texttt{code/dimension} and \texttt{code/identical} test exact determinant, projection, rotation and Woodbury identities and finite cases of the dimension and block comparisons; no proof depends on them. The \texttt{integration} target recomputes the interval enclosures of the lower comparison (\texttt{table.py}, \texttt{envelope.cpp}, \texttt{marginal.cpp}), regenerates with \texttt{boxes.cpp} the list \texttt{unresolved.csv} of the $1{,}496{,}379$ boxes left open and compares it byte for byte. A row of that list certifies neither feasibility nor a violating coupling. The quick run includes \texttt{comparisons}; the full run also includes \texttt{integration}.
+The \texttt{comparisons} target runs the certificates at $r=-9/20$ described below and the tests of determinant, projection and endpoint formulas. The programs in \texttt{code/dimension} and \texttt{code/identical} test exact determinant, projection, rotation and Woodbury identities and finite cases of the dimension and block comparisons; no proof depends on them. The \texttt{integration} target recomputes the interval enclosures of the lower comparison (\texttt{table.py}, \texttt{envelope.cpp}, \texttt{marginal.cpp}), regenerates with \texttt{boxes.cpp} the list \texttt{unresolved.csv} of the $1{,}496{,}379$ boxes left open by this preliminary test and compares it byte for byte. The complete lower and upper comparisons at $r=-9/20$ are the separate calculations of \cite{exact}, replayed with its own programs. A row of that list certifies neither feasibility nor a violating coupling. The quick run includes \texttt{comparisons}; the full run also includes \texttt{integration}.
 
 \subsection{Reading the certificates alongside the proofs}
 A local calculation can support different conclusions depending on the comparison that enters the count. Four distinctions matter for replication.
 \begin{enumerate}
  \item \textbf{Determinants and curvature.}
- Two files report tests at the same three isolated solutions. The failure of a norm bound is recorded in \texttt{results/obstruction.txt}. The calculation using the full conditional covariance is recorded in \texttt{results/dual/verification.txt}. The positive pivots at factor $.93$ certify a local inequality on each symmetry class. To extend that inequality to a count upper bound, one must also localize all competitors. This last step is proved near zero sum in Sections~\ref{sec:bridge}--\ref{sec:identification}.
+ Two files report tests at the same three isolated solutions. The failure of a norm bound is recorded in \texttt{results/obstruction.txt}. The calculation using the full conditional covariance is recorded in \texttt{results/dual/verification.txt}. The positive pivots at factor $.93$ certify a local inequality on each symmetry class. To extend that inequality to a count upper bound, one must also localize all competitors. This last step is proved near zero sum in Sections~\ref{sec:bridge}--\ref{sec:identification} and, with computer assistance, at $-9/20$ in \cite{exact}.
  \item \textbf{Scalar roots and probability limits.}
  The signed slopes and curvature enclosures in \texttt{results/branch.txt} concern the stationary value. The two additional comparisons for identification are described in Sections~\ref{sec:discussion} and~\ref{sec:outlook}. Near zero sum the separate rescaling has a limiting Jacobian determinant $16/(9\pi^3)$. Its nonvanishing is one input to the implicit-function argument. None of the sample values in the table supplies a numerical endpoint for the interval of identification.
  \item \textbf{Rational bounds and typical restrictions.}
@@ -16939,6 +17093,8 @@ A local calculation can support different conclusions depending on the compariso
  from the files in \texttt{results}, widening each printed decimal endpoint by $10^{-15}$; \texttt{gain\_check.py} is an independent exact test of Lemma~\ref{lem:rotate4}.
  The lower comparison is certified only on the removed boxes; the remaining list records where it is open.
 \end{enumerate}
+\paragraph{The two certificates of \cite{exact} at $-9/20$.}
+The companion calculation uses the same root rectangle and conditional moment inputs as this paper. The lower certificate covers $6{,}993$ unordered pairs of nodes and includes Gaussian quadrature, tail and curvature allowances; its largest upper enclosure is about $-3.1507\cdot10^{-6}$. The upper certificate tests $128$ closed intervals and all four corner choices at both endpoints of the linear enclosure. Two integer implementations verify the resulting $1{,}024$ polynomial bounds. The input to each of those checks includes an error bound for the entire time interval. These programs and their records are part of \cite{exact}, not of this package.
 All calculations use local inputs after installing the stated dependencies. Verification starts from the distributed checksums, before generating a new PDF. The reference logs give the actual run outcomes. Fixed analytic tolerances in the proofs are independent of timing and machine-specific paths in those logs.
 
 % ---- paper/references.tex ----
@@ -16950,11 +17106,12 @@ All calculations use local inputs after installing the stated dependencies. Veri
 \phantomsection\addcontentsline{toc}{section}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{8pt}
-\bibitem{gaussian} T. Atashbar (2026a). The typical number of Nash equilibria in Gaussian bimatrix games. Preprint, version 1.2, 17 December. Not yet peer reviewed. \doi{10.5281/zenodo.25341317} (all versions; version 1.2: \doi{10.5281/zenodo.25363378}). \url{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games}.
-\bibitem{univ} T. Atashbar (2026b). Finite-variance universality for the typical number of Nash equilibria. Preprint, version 1.0, 17 December. Not yet peer reviewed. \doi{10.5281/zenodo.25362771} (all versions). \url{https://github.com/tatashbar/finite-variance-universality-nash-equilibria}.
+\bibitem{gaussian} T. Atashbar (2026a). The typical number of Nash equilibria in Gaussian bimatrix games. Preprint, version 1.3, 17 December. Not yet peer reviewed. \doi{10.5281/zenodo.25341317} (all versions; version 1.3: \doi{10.5281/zenodo.25365414}). \url{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games}.
+\bibitem{univ} T. Atashbar (2026b). Finite-variance universality for the typical number of Nash equilibria. Preprint, version 1.1, 17 December. Not yet peer reviewed. \doi{10.5281/zenodo.25362771} (all versions; version 1.1: \doi{10.5281/zenodo.25365415}). \url{https://github.com/tatashbar/finite-variance-universality-nash-equilibria}.
 \bibitem{earlier} T. Atashbar (2026c). The typical random game has fewer Nash equilibria than the average. Preprint, version 1.1, 12 December. Not yet peer reviewed. \doi{10.5281/zenodo.25112191}. \href{https://hexagonmath.org/pdf/2612.01510v2}{HexagonMath 2612.01510v2}. Reference [4] in \cite{gaussian}.
 \bibitem{second} T. Atashbar (2026d). The second-moment exponent of the number of Nash equilibria in random bimatrix games is attained at a symmetric point. Preprint, version 1.0, 15 December. Not yet peer reviewed. \doi{10.5281/zenodo.25253442}. Reference [5] in \cite{gaussian}.
 \bibitem{concentration} T. Atashbar (2026e). Concentration of the number of Nash equilibria in Gaussian bimatrix games across the full correlation range. Preprint, version 1.0, 17 December. Not yet peer reviewed. \doi{10.5281/zenodo.25365353} (all versions; version 1.0: \doi{10.5281/zenodo.25365354}). \url{https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games}.
+\bibitem{exact} T. Atashbar (2026f). The typical number of Nash equilibria in Gaussian bimatrix games at correlation $-9/20$. Preprint, version 1.0, 18 December. Not yet peer reviewed. \doi{10.5281/zenodo.25370097} (all versions; version 1.0: \doi{10.5281/zenodo.25370098}). \url{https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20}.
 \bibitem{berg} J. Berg (2000). Statistical mechanics of random two-player games. \emph{Physical Review E} 61, 2327--2339. \doi{10.1103/PhysRevE.61.2327}. \arxiv{cond-mat/9910357}.
 \bibitem{be} J. Berg and A. Engel (1998). Matrix games, mixed strategies, and statistical mechanics. \emph{Physical Review Letters} 81, 4999--5002. \doi{10.1103/PhysRevLett.81.4999}. \arxiv{cond-mat/9809265}.
 \bibitem{bw} J. Berg and M. Weigt (1999). Entropy and typical properties of Nash equilibria in two-player games. \emph{Europhysics Letters} 48, 129--135. \doi{10.1209/epl/i1999-00456-2}. \arxiv{cond-mat/9905076}.
