@@ -15,7 +15,10 @@ no extended evaluation and no fused multiply-add contraction. The
 compiler flags are in check.sh. The reference run used GNU/Linux x86-64,
 GCC 14.2.0, MPFR 4.2.2 and Python 3.12.16. It took about 4 minutes
 15 seconds with eight OpenMP threads. Set OMP_NUM_THREADS to change
-the thread count.
+the thread count. The leftmost patch [-0.600, -0.595] passes with about
+1 percent margin (the residual check reaches 0.990 of its threshold);
+an interval library with wider transcendental endpoints than MPFR (for
+example a replay without MPFR) can fail there.
 
 gauss_check.py verifies gl.hpp using integer Legendre recurrence,
 rational bounds on the weights and a byte-for-byte comparison to

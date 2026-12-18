@@ -1,0 +1,7 @@
+3000 common-denominator comparisons and 9 vertex tests passed
+r=-0.999 games=32 equilibria=32 inactive=110 active=136
+r=-0.450 games=32 equilibria=48 inactive=206 active=146
+r= 0.000 games=32 equilibria=52 inactive=242 active=130
+r= 0.450 games=32 equilibria=70 inactive=352 active=130
+r= 0.999 games=32 equilibria=150 inactive=714 active=334
+All energy and exact conditional row tests passed.

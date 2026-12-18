@@ -1,0 +1,19 @@
+PASS reciprocal diagonal innovation cost
+PASS asymmetric crossed terms
+PASS ray exponent, independent of the tilt prefactor
+PASS gradient in chi
+PASS gradient in mu
+PASS gradient in eta
+PASS gradient in lambda
+PASS gradient in q
+PASS rescaled row 1
+PASS rescaled row 2
+PASS rescaled row 3
+PASS rescaled row 4
+PASS rescaled row 5
+PASS rescaled row 6
+PASS limiting Jacobian determinant 16/(9*pi**3)
+PASS support profile
+PASS square at support maximizer
+PASS cubic coefficient
+PASS obstruction margin squared comparison 2/(9*pi)

@@ -1,0 +1,5 @@
+PASS normal bounds and constants
+PASS sign -1 boxes 400 maximum < -0.004, signed rational upper rounded up to 1e-6: -0.005482
+PASS sign 1 boxes 400 maximum < -0.004, signed rational upper rounded up to 1e-6: -0.006759
+PASS p >= 0.66 at r = 1
+PASS untilted trial > 0.006

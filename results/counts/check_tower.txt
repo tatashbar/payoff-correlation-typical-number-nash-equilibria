@@ -1,0 +1,9 @@
+correlation -999/1000, exact rotated identities 243, equality cases 3
+correlation -9/20, exact rotated identities 243, equality cases 4
+correlation -1/4, exact rotated identities 243, equality cases 3
+correlation 0, exact rotated identities 243, equality cases 19
+correlation 2/5, exact rotated identities 243, equality cases 3
+correlation 999/1000, exact rotated identities 243, equality cases 3
+correlation 1, exact rotated identities 243, equality cases 171
+exact posterior square completions 81
+PASS

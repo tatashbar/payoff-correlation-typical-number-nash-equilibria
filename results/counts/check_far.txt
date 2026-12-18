@@ -1,0 +1,7 @@
+Exact checks passed on 900 rational test cases.
+u=-1.000 integral=1.0638460807 formula=1.0638460811 diff=-3.79e-10
+u=-0.800 integral=0.9083277079 formula=0.9083277079 diff=3.04e-12
+u=-0.450 integral=0.6567284156 formula=0.6567284156 diff=1.43e-12
+u= 0.000 integral=0.3761263890 formula=0.3761263890 diff=-2.4e-12
+u= 0.500 integral=0.1329807601 formula=0.1329807601 diff=-1.37e-11
+u= 0.875 integral=0.0166225950 formula=0.0166225950 diff=-5.9e-11

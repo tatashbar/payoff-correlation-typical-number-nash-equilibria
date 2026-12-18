@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
 # Rerun the programs in a fresh directory and compare with the saved outputs in results/.
 # Never overwrites the distributed files.
-# Usage: bash replay.sh [quick|full|foundation|analysis|local|dual|branch|gaussian|predictors]
+# Usage: bash replay.sh [quick|full|foundation|analysis|counts|local|dual|branch|gaussian|predictors]
 # The gaussian target (also part of full) needs GAUSSIAN_DIR = a checkout of
 # https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games at tag v1.1.
 set -euo pipefail
 cd -- "$(dirname -- "$0")"
 root="$PWD"
 mode=${1:-quick}
-if [[ $# -gt 1 || ! "$mode" =~ ^(quick|full|foundation|analysis|local|dual|branch|gaussian|predictors)$ ]]; then
-    echo "Usage: bash replay.sh [quick|full|foundation|analysis|local|dual|branch|gaussian|predictors]" >&2
+if [[ $# -gt 1 || ! "$mode" =~ ^(quick|full|foundation|analysis|counts|local|dual|branch|gaussian|predictors)$ ]]; then
+    echo "Usage: bash replay.sh [quick|full|foundation|analysis|counts|local|dual|branch|gaussian|predictors]" >&2
     exit 2
 fi
 out=$(mktemp -d)
@@ -19,7 +19,7 @@ export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 export OMP_NUM_THREADS="${OMP_NUM_THREADS:-4}"
 export MPFR_LIBS="${MPFR_LIBS:--l:libmpfr.so.6}"
 export MPLCONFIGDIR="$out/mpl"
-mkdir -p "$out"/{foundation,dual,mpl}
+mkdir -p "$out"/{foundation,dual,mpl,counts}
 
 # Byte comparison that ignores CR line ends and the line naming the MPFR release
 # (the enclosures do not depend on the release, since MPFR rounds correctly).
@@ -93,6 +93,20 @@ verify_analysis() {
     python3 -I -B code/dual/dual.py > "$out/dual/exploratory_grid.txt"
     compare_diagnostic dual/exploratory_grid.txt
 }
+verify_counts() {
+    echo "Running the programs of code/counts (zero-sum checks and the certificates at identical payoffs)"
+    for f in code/counts/*.py; do
+        name=$(basename "$f" .py)
+        echo "Running $name"
+        python3 -I -B "$f" > "$out/counts/$name.txt"
+        case "$name" in
+            # exact symbolic or rational output: must agree byte for byte (line ends ignored)
+            algebra|cap|total_cap|edge_check|check_tower)
+                cmp <(tr -d '\r' < "results/counts/$name.txt") <(tr -d '\r' < "$out/counts/$name.txt") ;;
+            *) compare_diagnostic "counts/$name.txt" ;;
+        esac
+    done
+}
 verify_local() {
     echo "Rebuilding the root, response and determinant obstruction enclosures"
     bash code/foundation/check.sh > "$out/foundation/response.txt"
@@ -126,10 +140,11 @@ verify_predictors() {
     )
 }
 case "$mode" in
-    quick) verify_foundation; verify_analysis ;;
+    quick) verify_foundation; verify_analysis; verify_counts ;;
     full)
         verify_foundation
         verify_analysis
+        verify_counts
         verify_local
         verify_dual
         verify_branch
@@ -138,6 +153,7 @@ case "$mode" in
         ;;
     foundation) verify_foundation ;;
     analysis) verify_analysis ;;
+    counts) verify_counts ;;
     local) verify_local ;;
     dual) verify_dual ;;
     branch) verify_branch ;;

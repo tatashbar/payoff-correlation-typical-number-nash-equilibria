@@ -1,0 +1,4 @@
+PASS tangent upper for t >= 3
+PASS boxes 1919 maximum < 3608/10000, ceiling times 10^9: 360799999
+PASS total mixed and pure count upper at common payoffs
+PASS untilted mean exponent > 0.3615, floor times 10^9: 361571276
