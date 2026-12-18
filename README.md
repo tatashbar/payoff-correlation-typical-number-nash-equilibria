@@ -2,10 +2,12 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Tohid Atashbar. Version 1.3, 18 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version 1.4, 18 December 2026. Not yet peer reviewed.
 DOI: https://doi.org/10.5281/zenodo.25363143 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25370207 . Version 1.2: https://doi.org/10.5281/zenodo.25366701 . Version 1.1: https://doi.org/10.5281/zenodo.25364507 . Version 1.0: https://doi.org/10.5281/zenodo.25363144
 
 ## What this is
+
+Version 1.4 adds cross-references only: the abstract, the overview and the reference list name the sixth text of the series, "The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games" (version 1.0), and cite the current versions of the other texts (Gaussian 1.5, finite-variance 1.3, concentration 1.2, correlation -9/20 1.1). No statement, proof, number, program or saved output changes.
 
 Version 1.3 adds Section 52.2 (Theorem 117 and Corollary 118). With the computer-assisted global comparisons of our text "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20" (version 1.0, doi 10.5281/zenodo.25370097), the fifth text of the series, the typical rate at r = -9/20 is identified: it lies in (.1981269210, .1981269238), and the support share in (.33469910, .33469922). By a further result of that text the identification holds on an open interval about -9/20 whose length is not computed. Theorem 117 of version 1.2 (Appendix A) is now Theorem 119; no other number changes. Every statement and proof of version 1.2 is kept unchanged; the passages on the state of the problem at -9/20 (abstract, overview, conclusion, status of the claims, verification appendix) are updated.
 
@@ -22,7 +24,7 @@ A paper (`paper/payoff_correlation_typical_number_nash_equilibria.pdf`, with its
 
 ## What the paper proves
 
-Consider an n-action bimatrix game whose cells are independent and whose two payoffs in each cell are standard Gaussian with correlation r (r = -1 is zero sum, r = 1 identical payoffs). N_n(r) counts all pure and mixed Nash equilibria and L_n = (1/n) log N_n. Statement numbers are those of version 1.3 (they differ from versions 1.0 and 1.1; from version 1.2 only Theorem 119, formerly 117, and the new Theorem 117 and Corollary 118).
+Consider an n-action bimatrix game whose cells are independent and whose two payoffs in each cell are standard Gaussian with correlation r (r = -1 is zero sum, r = 1 identical payoffs). N_n(r) counts all pure and mixed Nash equilibria and L_n = (1/n) log N_n. Statement numbers are those of version 1.4, the same as in version 1.3 (they differ from versions 1.0 and 1.1; from version 1.2 only Theorem 119, formerly 117, and the new Theorem 117 and Corollary 118).
 
 1. **Theorems 6 and 7 (the mean).** The exponent beta(r) of E N_n(r) on [-1,1], with a unique symmetric maximizer, beta(0) = 0.2816443825 and slope 0.1280358894 at zero; beta(1) = 0.36163.... It agrees with the annealed calculation of Berg and Weigt (1999). *Status: proved in the text.*
 2. **Theorem 1 (growth and separation).** For each fixed -1 < r <= 1 the count grows exponentially with high probability, and L_n stays a fixed amount below beta(r); the positive lower bound is uniform on [0,1]. *Status: proved in the text, without computer assistance and without hypothesis (H).*
@@ -42,12 +44,13 @@ Consider an n-action bimatrix game whose cells are independent and whose two pay
 
 At other fixed correlations, outside the interval of Corollary 118, the existence of the typical rate is open; for |r| < 1, by Theorem 18, it is equivalent to the convergence of E L_n, and by the concentration text the same holds on [-1, 1] (Section 53).
 
-## The other four texts
+## The other five texts
 
 - **The Typical Number of Nash Equilibria in Gaussian Bimatrix Games** (independent Gaussian payoffs, the case r = 0; computer-assisted proof that the typical rate is s_* in (0.27724911574, 0.27724911592)): https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25341317 (all versions).
 - **Finite-Variance Universality for the Typical Number of Nash Equilibria** (independent payoffs from a general law with finite variance compared with a smoothed Gaussian integral): https://github.com/tatashbar/finite-variance-universality-nash-equilibria , DOI https://doi.org/10.5281/zenodo.25362771 (all versions).
 - **Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range** (concentration of the log count uniformly on the closed interval [-1, 1], equicontinuity of its mean): https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25365353 (all versions).
 - **The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20** (computer-assisted proof of the two global comparisons at r = -9/20, which identify the typical rate there and on an open interval about it; Section 52.2 of this text applies them): https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20 , DOI https://doi.org/10.5281/zenodo.25370097 (all versions).
+- **The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games** (Gaussian payoffs correlated within each cell: conditions that any failure of convergence of the means of L_n(r) must satisfy; it does not prove convergence, and whether the limit exists at every correlation remains open): https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25400153 (all versions).
 
 ## Programs
 
