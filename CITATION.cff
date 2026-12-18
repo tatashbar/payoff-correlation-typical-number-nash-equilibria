@@ -6,11 +6,11 @@ authors:
   - family-names: "Atashbar"
     given-names: "Tohid"
     orcid: "https://orcid.org/0009-0006-9907-2777"
-version: "1.1"
+version: "1.2"
 date-released: "2026-12-17"
 license: CC-BY-4.0
 repository-code: "https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria"
-abstract: "For n-action bimatrix games with Gaussian payoffs of within-cell correlation r, the paper proves the exponent of the expected number of Nash equilibria on [-1,1], exponential growth of the count with high probability strictly below that exponent for every r > -1, concentration of the log count for |r| < 1, the exact typical rate near zero sum with its cubic term (on an interval whose size is not computed), and small-support exponents up to identical payoffs; at identical payoffs the log count per action is at most .3608 with exponentially high probability (computer-assisted); near r = 0, under computer-assisted results of the Gaussian paper (doi:10.5281/zenodo.25341317) taken as hypothesis (H), the typical rate exists and has slope 0.12867234 at zero (computer-assisted enclosure). Not yet peer reviewed."
+abstract: "For n-action bimatrix games with Gaussian payoffs of within-cell correlation r, the text proves the exponent of the expected number of Nash equilibria on [-1,1], exponential growth of the count with high probability strictly below that exponent for every r > -1, concentration of the log count and, when games are weighted by their number of equilibria, concentration about a continuous rate above the mean exponent, both for |r| < 1, the exact typical rate near zero sum with its cubic term (on an interval whose size is not computed), small-support exponents up to identical payoffs, and concentration at identical payoffs along a set of dimensions of density one; at identical payoffs the log count per action is at most .3608 with exponentially high probability (computer-assisted); near r = 0, under computer-assisted results of the Gaussian paper (doi:10.5281/zenodo.25341317) taken as hypothesis (H), the typical rate exists and has slope 0.12867234 at zero (computer-assisted enclosure); at r = -9/20 partial computer-assisted comparison bounds are given. Not yet peer reviewed."
 keywords:
   - random games
   - Nash equilibria

@@ -1,0 +1,4 @@
+PASS root padding
+PASS padded moment bounds
+PASS Frechet and endpoint
+PASS unresolved boxes 1496379 merged rows 81560

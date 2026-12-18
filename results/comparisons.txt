@@ -1,0 +1,77 @@
+Running the certificates at r = -9/20 and the finite tests in code/minus920, code/dimension and code/identical
+Running code/minus920/audit_inputs.py
+PASS. The padded inputs imply all anchor moment bounds and S(0).
+PASS. Both signs of the mixed coefficient and the H*, D+ and D- bounds hold.
+Running code/minus920/anchor.py
+PASS S(0) in .27724911574 .27724911592
+PASS s in .75689 .75690
+PASS t in .48312 .48313
+PASS nu in .76304 .76305
+PASS lambda in .16978 .16979
+PASS chi in .52413 .52414
+PASS eta in -.03466 -.03465
+PASS Var A in 0 .36
+PASS E A^2 in 0 .96
+PASS E B^2 in 0 1.17
+PASS p in .334 .335
+PASS V in .830 .831
+PASS E Y^2 in 0 .64
+PASS mu/k^2 in 0 289/400
+PASS l^2/k^2 in 253009/62500 1014049/250000
+PASS p/k^2 in 2401/400 15129/2500
+PASS E H^2 in 0 1.65
+PASS E(K-1)^2 in 0 .082
+PASS E K^2 in 0 .75
+PASS E C^2 in .348 .35
+PASS active second moment coefficient in 0 2.53
+PASS weighted Taylor bound, two quadratic margins and near-coincidence slack
+Running code/minus920/variance.py
+Closed boxes, maximum depth: (328, 15)
+PASS: variance <= 6/5 + beta^2/10 on the rectangle
+Running code/minus920/gain_check.py
+PASS 384 asymmetric rational cross-moment identities
+Running code/minus920/check_upper.py
+Printed derivative bounds in branch.txt agree.
+Root and continuation enclosures imply S > 39570700823/200000000000
+Tilted half-normal mean and exponent enclosed.
+Global and restricted quadratic inequalities verified.
+Stationary superlevel: .298 < P < .403, .45 < mean tie < .714, |half difference| < .102.
+Projection and entropy loss sum < 149/31250
+Both full residuals >1/4000 and both projected square residuals >.012.
+Running code/minus920/upper/certify.py
+Hidden-mean covariance map [[[0.348486487,0.348564204], [-0.653799681,-0.653694442], [1.6377373,1.63796255]], [[-0.122109652,-0.122044916], [-0.022430077,-0.0223546983], [0.726327158,0.72644409]], [[0.0808048208,0.0808591585], [0.109840425,0.109898686], [0.348486487,0.348564204]]]
+hidden covariance 0.9 W-J(W): [0.0883523131,0.0885192764] [-0.000485388397,-0.000371606262] [0.0894751053,0.0895631103]
+mode 1 negative base above 1/2, below 50; scaled gap pivot x1e6 above 38306
+Mode 1 linear multiplier norms below ['9/10', '9/10', '9/5', '7/5', '9/10', '13/10', '13/5']
+mode -1 negative base above 1/2, below 50; scaled gap pivot x1e6 above 555881
+Mode -1 linear multiplier norms below ['9/10', '9/10', '9/5', '7/5', '9/10', '13/10', '13/5']
+PASS: both 6 by 6 mode checks, multiplier bounds, anchor at -9/20
+Running code/minus920/lower/quad.py and verify.py on the saved logs
+boundary and sum -0.0077460549839631744 -0.09367611708316824 30
+PASS root padding
+PASS padded moment bounds
+PASS Frechet and endpoint
+PASS unresolved boxes 1496379 merged rows 81560
+Running code/dimension/scales_check.py
+PASS  512 paths, expected sum = stopped gap = 59821/103040
+PASS  4046 exact deletion comparisons
+PASS  11286 exact floor comparisons
+Running code/dimension/block_check.py
+PASS exact site-to-block contraction, cases 144
+PASS conditional sign obstruction, absolute lower bound on 4s^2 times bracket 54281/625
+Running code/dimension/hierarchy_check.py
+PASS finite derivative recursion and telescoping weights on 75 exact trees
+PASS disjoint configuration curvature identities on 27 covariance choices
+Running code/dimension/centered_check.py
+PASS exact centered conditional covariance contractions 4320
+Running code/dimension/check_fraction.py
+PASS fractional checks: hierarchy weights, conditional tilt, secants, noise sandwich
+Finite arithmetic diagnostics only. No conclusion about the unsmoothed low-power limit.
+Running code/identical/donor_check.py
+PASS  132 exact donor rotations, positivity, cap, sum and squared norm
+Running code/identical/rotation.py
+PASS 12 exact common-payoff rotations, shifts and contrast ranks
+PASS scalar sparse-exception check through dimension 65536
+Running code/identical/check_woodbury.py
+PASS 40 exact rational cases, weak ranks 0 through 4, k = 8
+PASS compressed equations, positive strategies, direct solves, reverse slope

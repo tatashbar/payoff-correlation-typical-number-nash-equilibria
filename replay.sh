@@ -1,15 +1,18 @@
 #!/usr/bin/env bash
 # Rerun the programs in a fresh directory and compare with the saved outputs in results/.
 # Never overwrites the distributed files.
-# Usage: bash replay.sh [quick|full|foundation|analysis|counts|local|dual|branch|gaussian|predictors]
+# Usage: bash replay.sh [quick|full|foundation|analysis|counts|comparisons|local|dual|branch|integration|gaussian|predictors]
+# quick = foundation, analysis, counts and comparisons; full adds local, dual, branch,
+# integration, gaussian and predictors.
+# The integration target (also part of full) needs g++ (C++17): a few minutes with g++, about 20 minutes with MSVC.
 # The gaussian target (also part of full) needs GAUSSIAN_DIR = a checkout of
 # https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games at tag v1.1.
 set -euo pipefail
 cd -- "$(dirname -- "$0")"
 root="$PWD"
 mode=${1:-quick}
-if [[ $# -gt 1 || ! "$mode" =~ ^(quick|full|foundation|analysis|counts|local|dual|branch|gaussian|predictors)$ ]]; then
-    echo "Usage: bash replay.sh [quick|full|foundation|analysis|counts|local|dual|branch|gaussian|predictors]" >&2
+if [[ $# -gt 1 || ! "$mode" =~ ^(quick|full|foundation|analysis|counts|comparisons|local|dual|branch|integration|gaussian|predictors)$ ]]; then
+    echo "Usage: bash replay.sh [quick|full|foundation|analysis|counts|comparisons|local|dual|branch|integration|gaussian|predictors]" >&2
     exit 2
 fi
 out=$(mktemp -d)
@@ -107,6 +110,39 @@ verify_counts() {
         esac
     done
 }
+verify_comparisons() {
+    # anchor.txt and anchor85.txt are the first 7 and 85 lines of the saved dual intervals.
+    cmp <(tr -d '\r' < code/minus920/lower/anchor.txt) <(tr -d '\r' < results/dual/dual_intervals.txt | head -n 7)
+    cmp <(tr -d '\r' < code/minus920/upper/anchor85.txt) <(tr -d '\r' < results/dual/dual_intervals.txt | head -n 85)
+    (
+      echo "Running the certificates at r = -9/20 and the finite tests in code/minus920, code/dimension and code/identical"
+      for k in audit_inputs anchor variance gain_check; do
+          echo "Running code/minus920/$k.py"
+          python3 -I -B "code/minus920/$k.py"
+      done
+      echo "Running code/minus920/check_upper.py"
+      python3 -I -B code/minus920/check_upper.py results/branch.txt
+      echo "Running code/minus920/upper/certify.py"
+      python3 -I -B code/minus920/upper/certify.py
+      # quad.py and verify.py read the saved logs of code/minus920/lower from their own folder.
+      echo "Running code/minus920/lower/quad.py and verify.py on the saved logs"
+      (cd code/minus920/lower && python3 -I -B quad.py && python3 -I -B verify.py)
+      for k in dimension/scales_check dimension/block_check dimension/hierarchy_check dimension/centered_check \
+               dimension/check_fraction identical/donor_check identical/rotation identical/check_woodbury; do
+          echo "Running code/$k.py"
+          python3 -I -B "code/$k.py"
+      done
+    ) | tee "$out/comparisons.txt"
+    # Each program asserts its inequalities and identities, so a failure stops the run.
+    # Every printed number is exact (a rational, an integer, or the correctly rounded value of an
+    # exact rational), so the whole transcript must agree byte for byte (line ends ignored).
+    cmp <(tr -d '\r' < "$out/comparisons.txt") <(tr -d '\r' < results/comparisons.txt)
+}
+verify_integration() {
+    echo "Recompiling the lower enclosures and regenerating unresolved.csv (g++ needed)"
+    # Logs that differ are reported; unresolved.csv must agree byte for byte (line ends ignored).
+    sh code/minus920/lower/replay.sh | tee "$out/integration.txt"
+}
 verify_local() {
     echo "Rebuilding the root, response and determinant obstruction enclosures"
     bash code/foundation/check.sh > "$out/foundation/response.txt"
@@ -140,23 +176,27 @@ verify_predictors() {
     )
 }
 case "$mode" in
-    quick) verify_foundation; verify_analysis; verify_counts ;;
+    quick) verify_foundation; verify_analysis; verify_counts; verify_comparisons ;;
     full)
         verify_foundation
         verify_analysis
         verify_counts
+        verify_comparisons
         verify_local
         verify_dual
         verify_branch
+        verify_integration
         verify_gaussian
         verify_predictors
         ;;
     foundation) verify_foundation ;;
     analysis) verify_analysis ;;
     counts) verify_counts ;;
+    comparisons) verify_comparisons ;;
     local) verify_local ;;
     dual) verify_dual ;;
     branch) verify_branch ;;
+    integration) verify_integration ;;
     gaussian) verify_gaussian ;;
     predictors) verify_predictors ;;
 esac

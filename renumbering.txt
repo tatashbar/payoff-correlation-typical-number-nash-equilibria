@@ -1,0 +1,129 @@
+Payoff Correlation and the Typical Number of Nash Equilibria: statement numbers, version 1.1 -> version 1.2
+Versions 1.1 and 1.2 use one counter for theorems, lemmas, propositions and corollaries.
+Version 1.2 adds a numbered theorem in Section 1 and new Parts III, VII and XI. Every number of version 1.1 from Lemma 4 on
+therefore changes. Pages are those of the version 1.2 PDF.
+
+A. The 79 statements of version 1.1
+version 1.1 | version 1.2 | page | label
+Theorem 1 | Theorem 1 | 6 | th:growth
+Theorem 2 | Theorem 2 | 7 | th:zero-law
+Theorem 3 | Theorem 3 | 9 | th:main
+Lemma 4 | Lemma 5 | 17 | lem:jacbounds
+Theorem 5 | Theorem 6 | 18 | thm:annealed
+Theorem 6 | Theorem 7 | 19 | thm:anneal-symmetric
+Proposition 7 | Proposition 8 | 21 | prop:concavity
+Theorem 8 | Theorem 9 | 22 | thm:biased
+Corollary 9 | Corollary 10 | 23 | cor:sep
+Theorem 10 | Theorem 11 | 25 | thm:minus
+Lemma 11 | Lemma 12 | 26 | lem:dwindow
+Proposition 12 | Proposition 13 | 30 | prop:pure
+Theorem 13 | Theorem 14 | 32 | th:quality
+Lemma 14 | Lemma 15 | 33 | lem:qpressure
+Corollary 15 | Corollary 16 | 36 | cor:sharpselection
+Corollary 16 | Corollary 17 | 37 | cor:criticalcut
+Theorem 17 | Theorem 18 | 38 | th:vcon
+Theorem 18 | Theorem 19 | 44 | th:vexp
+Corollary 19 | Corollary 20 | 50 | cor:vequi
+Corollary 20 | Corollary 21 | 51 | cor:interior
+Proposition 21 | Proposition 37 | 82 | prop:scalarstationary
+Theorem 22 | Theorem 38 | 82 | thm:scalarresponse
+Theorem 23 | Theorem 39 | 86 | th:ct
+Lemma 24 | Lemma 40 | 88 | lem:ctdet
+Theorem 25 | Theorem 41 | 93 | th:signed
+Theorem 26 | Theorem 42 | 97 | th:oneaxis
+Lemma 27 | Lemma 43 | 99 | lem:approx
+Lemma 28 | Lemma 44 | 101 | lem:rotation
+Theorem 29 | Theorem 45 | 102 | th:paircorr
+Proposition 30 | Proposition 46 | 111 | up:prop
+Theorem 31 | Theorem 47 | 119 | th:strength
+Lemma 32 | Lemma 48 | 123 | lem:Kspec
+Theorem 33 | Theorem 49 | 124 | thm:hardpair
+Lemma 34 | Lemma 50 | 131 | lem:hardapprox
+Theorem 35 | Theorem 51 | 132 | thm:negative
+Corollary 36 | Corollary 52 | 136 | cor:negperturb
+Corollary 37 | Corollary 53 | 137 | cor:negslope
+Proposition 38 | Proposition 54 | 139 | prop:oneupper
+Theorem 39 | Theorem 55 | 141 | thm:sharpminus
+Corollary 40 | Corollary 56 | 145 | cor:sharpcluster
+Corollary 41 | Corollary 57 | 146 | cor:third
+Corollary 42 | Corollary 58 | 148 | cor:secondnorm
+Theorem 43 | Theorem 59 | 149 | th:linear
+Theorem 44 | Theorem 60 | 157 | th:sparsefine
+Theorem 45 | Theorem 61 | 160 | th:linendpoint
+Lemma 46 | Lemma 62 | 164 | lem:enddensityobs
+Lemma 47 | Lemma 63 | 166 | lem:endlocal
+Lemma 48 | Lemma 64 | 168 | lem:enddelete
+Corollary 49 | Corollary 65 | 170 | cor:uniformfine
+Theorem 50 | Theorem 66 | 173 | th:sparse
+Theorem 51 | Theorem 67 | 176 | th:profilegap
+Corollary 52 | Corollary 68 | 179 | cor:profedge
+Proposition 53 | Proposition 69 | 180 | prop:cap
+Theorem 54 | Theorem 70 | 181 | th:totalcap
+Proposition 55 | Proposition 81 | 207 | prop:obstruction
+Theorem 56 | Theorem 82 | 209 | thm:certpath
+Proposition 57 | Proposition 83 | 216 | dual:prop
+Proposition 58 | Proposition 84 | 218 | dual:cert
+Proposition 59 | Proposition 85 | 219 | prop:branchcenter
+Proposition 60 | Proposition 86 | 220 | prop:branchlower
+Proposition 61 | Proposition 87 | 221 | prop:fixed-endpoint
+Theorem 62 | Theorem 88 | 225 | thm:tilt-branch
+Corollary 63 | Corollary 89 | 229 | cor:peak
+Lemma 64 | Lemma 90 | 230 | lem:cubic-layer
+Lemma 65 | Lemma 91 | 232 | lem:cubic-small
+Proposition 66 | Proposition 92 | 234 | prop:faroverlap
+Theorem 67 | Theorem 93 | 237 | th:count
+Theorem 68 | Theorem 94 | 238 | th:window
+Theorem 69 | Theorem 95 | 241 | th:tower
+Proposition 70 | Proposition 96 | 245 | prop:towmax
+Proposition 71 | Proposition 97 | 247 | pr:towcomp
+Theorem 72 | Theorem 98 | 251 | r3:edge-curv
+Theorem 73 | Theorem 99 | 255 | r3:uniform-theorem
+Lemma 74 | Lemma 100 | 259 | lem:bridge
+Proposition 75 | Proposition 101 | 260 | r3:second-lemma
+Lemma 76 | Lemma 102 | 264 | lem:hidden
+Theorem 77 | Theorem 103 | 267 | th:exactprofile
+Corollary 78 | Corollary 104 | 269 | cor:commonlimit
+Theorem 79 | Theorem 117 | 297 | thm:scalar-edge
+
+B. The new statements of version 1.2
+version 1.2 | page | label
+Theorem 4 | 10 | intro:weighted
+Theorem 22 | 52 | sc:fracthm
+Corollary 23 | 53 | sc:mod
+Theorem 24 | 54 | sc:stop
+Proposition 25 | 57 | prop:r4det
+Lemma 26 | 59 | gl:noise
+Proposition 27 | 60 | gl:pressure
+Theorem 28 | 61 | gl:block
+Corollary 29 | 62 | gl:osc
+Theorem 30 | 62 | gl:quant
+Theorem 31 | 64 | g5:th
+Proposition 32 | 71 | g5:center
+Theorem 33 | 73 | f5:main
+Corollary 34 | 74 | f5:threshold
+Theorem 35 | 77 | f5:weighted
+Corollary 36 | 79 | f5:cont
+Theorem 71 | 184 | rot:main
+Corollary 72 | 188 | rot:ob
+Proposition 73 | 189 | rot:mass
+Proposition 74 | 190 | prop:pin
+Lemma 75 | 191 | ep:smallval
+Theorem 76 | 193 | ep:robust
+Theorem 77 | 198 | ep:density
+Corollary 78 | 203 | ep:rate
+Corollary 79 | 204 | ep:jump
+Proposition 80 | 205 | ep:layer
+Lemma 105 | 270 | lem:rotate4
+Lemma 106 | 271 | lem:subg4
+Theorem 107 | 272 | thm:strip4
+Proposition 108 | 274 | prop:four4
+Proposition 109 | 275 | prop:low5
+Proposition 110 | 281 | up:box
+Corollary 111 | 283 | up:first
+Corollary 112 | 284 | up:residual
+Corollary 113 | 285 | up:count
+Proposition 114 | 287 | r5:ball
+Corollary 115 | 288 | r5:equal
+Proposition 116 | 288 | r5:hidpr
+
+Totals: 79 old, 38 new, 117 in version 1.2.
