@@ -113,4 +113,8 @@ GAUSSIAN_DIR=gaussian-v1.1 bash replay.sh gaussian
 
 Paper, saved outputs and text: CC BY 4.0. Programs: MIT. See [LICENSE](LICENSE). The programs adapted from the Gaussian paper's repository keep their MIT notices (`code/LICENSE`, `code/foundation/LICENSE`, `code/branch/LICENSE`).
 
+## How to cite
+
+Atashbar, T. (2026). *Payoff Correlation and the Typical Number of Nash Equilibria.* Version 1.4, 18 December 2026. https://doi.org/10.5281/zenodo.25363143 (all versions); https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria. See `CITATION.cff`.
+
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
